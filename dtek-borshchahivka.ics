@@ -6,35 +6,14 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:6a7099f0-1f4b-4fda-9309-22da54dc2f52
+UID:b7217001-e8fc-4311-8be5-9f476abc9356
 SEQUENCE:0
-DTSTAMP:20261129T190017
-DTSTART;TZID=Europe/Kyiv:20261129T130000
-DTEND;TZID=Europe/Kyiv:20261129T193000
-SUMMARY:⚡️ ON ⟲ 18:50
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 19:00):\nШановні клієнти!\n\nЗа наказом Н
- ЕК Укренерго 29.11 діють стабілізаційні ві
- дключення електроенергії.  \n\nБудь ласк
- а\, розумно споживайте електроенергію — 
- це допоможе зменшити навантаження на ме
- режу та уникнути екстрених відключень.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 18:50
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:39cebd13-1df6-4f7f-93f7-2c639c9422af
-SEQUENCE:0
-DTSTAMP:20261129T190017
+DTSTAMP:20261129T193015
 DTSTART;TZID=Europe/Kyiv:20261129T193000
 DTEND;TZID=Europe/Kyiv:20261129T230000
-SUMMARY:🚫 OFF ⟲ 18:50
+SUMMARY:🚫 OFF ⟲ 19:21
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 19:00):\nШа
+ не повідомлення ДТЕК (перевірено 19:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 29.11 діють стабілізаційні відключення е
  лектроенергії.  \n\nБудь ласка\, розумно с
@@ -44,19 +23,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 18:50
+DESCRIPTION:🚫 OFF ⟲ 19:21
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3a3514f4-0093-499c-a236-6b2c00d9b9f4
+UID:0af57af9-14b0-4c9e-9610-11e57ce630c2
 SEQUENCE:0
-DTSTAMP:20261129T190017
+DTSTAMP:20261129T193015
 DTSTART;TZID=Europe/Kyiv:20261129T230000
 DTEND;TZID=Europe/Kyiv:20261130T000000
-SUMMARY:⚡️ ON ⟲ 18:50
+SUMMARY:⚡️ ON ⟲ 19:21
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 19:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 19:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 29.11 діють стабілізаційні ві
  дключення електроенергії.  \n\nБудь ласк
  а\, розумно споживайте електроенергію — 
@@ -65,7 +44,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 18:50
+DESCRIPTION:⚡️ ON ⟲ 19:21
 END:VALARM
 END:VEVENT
 END:VCALENDAR
