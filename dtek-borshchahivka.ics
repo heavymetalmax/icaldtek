@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:62468f85-2cca-4cae-8b09-d54635e7021b
+UID:69454210-2ad7-487a-99a7-f8077930c73e
 SEQUENCE:0
-DTSTAMP:20261129T073015
+DTSTAMP:20261129T080016
 DTSTART;TZID=Europe/Kyiv:20261129T020000
-DTEND;TZID=Europe/Kyiv:20261129T083000
-SUMMARY:⚡️ ON ⟲ 07:18
+DTEND;TZID=Europe/Kyiv:20261129T100000
+SUMMARY:⚡️ ON ⟲ 07:48
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 07:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 08:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 29.11 діють стабілізаційні ві
  дключення електроенергії.  \n\nБудь ласк
  а\, розумно споживайте електроенергію — 
@@ -23,18 +23,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 07:18
+DESCRIPTION:⚡️ ON ⟲ 07:48
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:39386c38-5ff2-4a06-96c1-381c4f7410f9
+UID:00cdaf3d-1565-49d1-91f5-e1db1f0087bf
 SEQUENCE:0
-DTSTAMP:20261129T073015
-DTSTART;TZID=Europe/Kyiv:20261129T083000
+DTSTAMP:20261129T080016
+DTSTART;TZID=Europe/Kyiv:20261129T100000
 DTEND;TZID=Europe/Kyiv:20261129T133000
-SUMMARY:🚫 OFF ⟲ 07:18
+SUMMARY:🚫 OFF ⟲ 07:48
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 07:30):\nШа
+ не повідомлення ДТЕК (перевірено 08:00):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 29.11 діють стабілізаційні відключення е
  лектроенергії.  \n\nБудь ласка\, розумно с
@@ -44,19 +44,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 07:18
+DESCRIPTION:🚫 OFF ⟲ 07:48
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:62ba4f1e-2a2b-4854-ba75-ad564d30fa21
+UID:b5c3c19d-c596-4217-82a0-4510da126175
 SEQUENCE:0
-DTSTAMP:20261129T073015
+DTSTAMP:20261129T080016
 DTSTART;TZID=Europe/Kyiv:20261129T133000
 DTEND;TZID=Europe/Kyiv:20261129T193000
-SUMMARY:⚡️ ON ⟲ 07:18
+SUMMARY:⚡️ ON ⟲ 07:48
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 07:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 08:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 29.11 діють стабілізаційні ві
  дключення електроенергії.  \n\nБудь ласк
  а\, розумно споживайте електроенергію — 
@@ -65,18 +65,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 07:18
+DESCRIPTION:⚡️ ON ⟲ 07:48
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:72dc5b85-8b7e-4bb7-bcb5-5885c9c12758
+UID:f62c625e-e7d6-4fff-8181-be76dc204371
 SEQUENCE:0
-DTSTAMP:20261129T073015
+DTSTAMP:20261129T080016
 DTSTART;TZID=Europe/Kyiv:20261129T193000
 DTEND;TZID=Europe/Kyiv:20261129T230000
-SUMMARY:🚫 OFF ⟲ 07:18
+SUMMARY:🚫 OFF ⟲ 07:48
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 07:30):\nШа
+ не повідомлення ДТЕК (перевірено 08:00):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 29.11 діють стабілізаційні відключення е
  лектроенергії.  \n\nБудь ласка\, розумно с
@@ -86,19 +86,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 07:18
+DESCRIPTION:🚫 OFF ⟲ 07:48
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e1210af3-68a3-4fc9-8e3b-85680b2ae239
+UID:658d72ea-4f18-4a10-8a6b-291481c038f6
 SEQUENCE:0
-DTSTAMP:20261129T073015
+DTSTAMP:20261129T080016
 DTSTART;TZID=Europe/Kyiv:20261129T230000
 DTEND;TZID=Europe/Kyiv:20261130T000000
-SUMMARY:⚡️ ON ⟲ 07:18
+SUMMARY:⚡️ ON ⟲ 07:48
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 07:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 08:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 29.11 діють стабілізаційні ві
  дключення електроенергії.  \n\nБудь ласк
  а\, розумно споживайте електроенергію — 
@@ -107,7 +107,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 07:18
+DESCRIPTION:⚡️ ON ⟲ 07:48
 END:VALARM
 END:VEVENT
 END:VCALENDAR
