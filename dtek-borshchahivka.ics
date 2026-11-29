@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:c6ef229e-a52e-4265-b175-846470487257
+UID:908193cf-dab7-4bfd-8f93-44917987cbf5
 SEQUENCE:0
-DTSTAMP:20261129T143013
+DTSTAMP:20261129T150016
 DTSTART;TZID=Europe/Kyiv:20261129T130000
 DTEND;TZID=Europe/Kyiv:20261129T193000
-SUMMARY:⚡️ ON ⟲ 14:19
+SUMMARY:⚡️ ON ⟲ 14:50
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 14:30):\nШановні клієнти!\n\nВ частині Бі
+ рено 15:00):\nШановні клієнти!\n\nВ частині Бі
  лоцерківського району зникло світло чер
  ез локальну аварію в мережі. Фахівці вже 
  працюють над відновленням електропоста
@@ -23,18 +23,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 14:19
+DESCRIPTION:⚡️ ON ⟲ 14:50
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:08f1b9e7-5d29-43c7-af60-cce055814039
+UID:ceb7dc31-a0a4-4862-a0dd-08eb4098d294
 SEQUENCE:0
-DTSTAMP:20261129T143013
+DTSTAMP:20261129T150016
 DTSTART;TZID=Europe/Kyiv:20261129T193000
 DTEND;TZID=Europe/Kyiv:20261129T230000
-SUMMARY:🚫 OFF ⟲ 14:19
+SUMMARY:🚫 OFF ⟲ 14:50
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 14:30):\nШа
+ не повідомлення ДТЕК (перевірено 15:00):\nШа
  новні клієнти!\n\nВ частині Білоцерківськ
  ого району зникло світло через локальну 
  аварію в мережі. Фахівці вже працюють на
@@ -44,19 +44,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 14:19
+DESCRIPTION:🚫 OFF ⟲ 14:50
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:25a0fdf8-7ace-45a6-ba5f-60f2d89b4073
+UID:d7d2dbd3-39db-47be-84a9-52f6c3bf1fbf
 SEQUENCE:0
-DTSTAMP:20261129T143013
+DTSTAMP:20261129T150016
 DTSTART;TZID=Europe/Kyiv:20261129T230000
 DTEND;TZID=Europe/Kyiv:20261130T000000
-SUMMARY:⚡️ ON ⟲ 14:19
+SUMMARY:⚡️ ON ⟲ 14:50
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 14:30):\nШановні клієнти!\n\nВ частині Бі
+ рено 15:00):\nШановні клієнти!\n\nВ частині Бі
  лоцерківського району зникло світло чер
  ез локальну аварію в мережі. Фахівці вже 
  працюють над відновленням електропоста
@@ -65,7 +65,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 14:19
+DESCRIPTION:⚡️ ON ⟲ 14:50
 END:VALARM
 END:VEVENT
 END:VCALENDAR
