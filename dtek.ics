@@ -6,34 +6,14 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:46bd5e70-734d-4660-a197-e30f26e722c3
+UID:e2421b76-b61c-4371-b30b-e038d9cee589
 SEQUENCE:0
-DTSTAMP:20261130T160012
-DTSTART;TZID=Europe/Kyiv:20261130T120000
-DTEND;TZID=Europe/Kyiv:20261130T163000
-SUMMARY:⚡️ ON ⟲ 15:49
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 16:00):\nШановні клієнти!\n\nЗа наказом Н
- ЕК Укренерго 30.11 діють стабілізаційні ві
- дключення електроенергії.  \n\nЧерез ава
- рію в мережі знеструмлено частково Біло
- церківський район. Тут графіки не діють.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 15:49
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:3a784eda-3448-411a-b3be-c83263d1263c
-SEQUENCE:0
-DTSTAMP:20261130T160012
+DTSTAMP:20261130T163015
 DTSTART;TZID=Europe/Kyiv:20261130T163000
 DTEND;TZID=Europe/Kyiv:20261130T203000
-SUMMARY:🚫 OFF ⟲ 15:49
+SUMMARY:🚫 OFF ⟲ 16:19
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 16:00):\nШа
+ не повідомлення ДТЕК (перевірено 16:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 30.11 діють стабілізаційні відключення е
  лектроенергії.  \n\nЧерез аварію в мережі
@@ -42,19 +22,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 15:49
+DESCRIPTION:🚫 OFF ⟲ 16:19
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:69bd4492-7cb4-43bd-a8dd-21db34cbdac8
+UID:a43c570d-d709-4d1f-ab23-3aa30c3f0ebe
 SEQUENCE:0
-DTSTAMP:20261130T160012
+DTSTAMP:20261130T163015
 DTSTART;TZID=Europe/Kyiv:20261130T203000
 DTEND;TZID=Europe/Kyiv:20261201T000000
-SUMMARY:⚡️ ON ⟲ 15:49
+SUMMARY:⚡️ ON ⟲ 16:19
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 16:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 16:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 30.11 діють стабілізаційні ві
  дключення електроенергії.  \n\nЧерез ава
  рію в мережі знеструмлено частково Біло
@@ -62,7 +42,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 15:49
+DESCRIPTION:⚡️ ON ⟲ 16:19
 END:VALARM
 END:VEVENT
 END:VCALENDAR
