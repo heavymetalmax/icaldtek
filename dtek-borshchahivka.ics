@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:266e1ff3-d7bf-44b2-8bc8-571028a2974f
+UID:184129da-51d9-4b1a-a9f0-a41afe54a513
 SEQUENCE:0
-DTSTAMP:20261201T090021
+DTSTAMP:20261201T093015
 DTSTART;TZID=Europe/Kyiv:20261201T090000
 DTEND;TZID=Europe/Kyiv:20261201T130000
-SUMMARY:⚡️ ON ⟲ 08:50
+SUMMARY:⚡️ ON ⟲ 09:20
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 09:00):\nШановні клієнти!\n\nЗа розпоряд
+ рено 09:30):\nШановні клієнти!\n\nЗа розпоряд
  женням НЕК Укренерго в частині Броварсь
  кого та Бориспілького районів застосову
  ються екстрені відключення.\nВ інших рай
@@ -23,18 +23,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 08:50
+DESCRIPTION:⚡️ ON ⟲ 09:20
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:750e3794-7a32-48f5-b060-41cd28739079
+UID:aabad136-c629-4936-9dfe-0bc239a0f608
 SEQUENCE:0
-DTSTAMP:20261201T090021
+DTSTAMP:20261201T093015
 DTSTART;TZID=Europe/Kyiv:20261201T130000
 DTEND;TZID=Europe/Kyiv:20261201T190000
-SUMMARY:🚫 OFF ⟲ 08:50
+SUMMARY:🚫 OFF ⟲ 09:20
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 09:00):\nШа
+ не повідомлення ДТЕК (перевірено 09:30):\nШа
  новні клієнти!\n\nЗа розпорядженням НЕК У
  кренерго в частині Броварського та Бори
  спілького районів застосовуються екстр
@@ -43,19 +43,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 08:50
+DESCRIPTION:🚫 OFF ⟲ 09:20
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b2f65da9-ce28-44b9-bef3-c39199172b4d
+UID:8329aada-40e2-4a97-8a31-81cf44ba47e5
 SEQUENCE:0
-DTSTAMP:20261201T090021
+DTSTAMP:20261201T093015
 DTSTART;TZID=Europe/Kyiv:20261201T190000
 DTEND;TZID=Europe/Kyiv:20261202T000000
-SUMMARY:⚡️ ON ⟲ 08:50
+SUMMARY:⚡️ ON ⟲ 09:20
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 09:00):\nШановні клієнти!\n\nЗа розпоряд
+ рено 09:30):\nШановні клієнти!\n\nЗа розпоряд
  женням НЕК Укренерго в частині Броварсь
  кого та Бориспілького районів застосову
  ються екстрені відключення.\nВ інших рай
@@ -64,7 +64,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 08:50
+DESCRIPTION:⚡️ ON ⟲ 09:20
 END:VALARM
 END:VEVENT
 END:VCALENDAR
