@@ -6,47 +6,66 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:12e9df0c-b7d6-4a49-910e-f9c77ee0819e
+UID:088ad89e-8df9-4c66-95ce-af3a23cd5115
 SEQUENCE:0
-DTSTAMP:20261203T160115
+DTSTAMP:20261203T163013
 DTSTART;TZID=Europe/Kyiv:20261203T140000
 DTEND;TZID=Europe/Kyiv:20261203T180000
-SUMMARY:⚡️ ON ⟲ 15:52
+SUMMARY:⚠️ ON ⟲ 16:20
 DESCRIPTION:Електроенергія має бути в наявнос
- ті.
+ ті.\n\nЗагальне повідомлення ДТЕК (переві
+ рено 16:30):\nШановні клієнти!\n\nЗа розпоряд
+ женням НЕК Укренерго в Бориспільському\,
+  Броварському\, Бучанському та Вишгородс
+ ькому районах застосовуються екстрені в
+ ідключення.\nВ інших районах діють графі
+ ки стабілізаційних відключень.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 15:52
+DESCRIPTION:⚠️ ON ⟲ 16:20
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0f99dc53-b01c-4df2-923d-703beb5c84b1
+UID:c5f2c99e-5291-4236-b55b-69c2557c361e
 SEQUENCE:0
-DTSTAMP:20261203T160115
+DTSTAMP:20261203T163013
 DTSTART;TZID=Europe/Kyiv:20261203T180000
 DTEND;TZID=Europe/Kyiv:20261203T220000
-SUMMARY:🚫 OFF ⟲ 15:52
-DESCRIPTION:Відключення за графіком.
+SUMMARY:⚠️ OFF ⟲ 16:20
+DESCRIPTION:Відключення за графіком.\n\nЗагаль
+ не повідомлення ДТЕК (перевірено 16:30):\nШа
+ новні клієнти!\n\nЗа розпорядженням НЕК У
+ кренерго в Бориспільському\, Броварсько
+ му\, Бучанському та Вишгородському район
+ ах застосовуються екстрені відключення.
+ \nВ інших районах діють графіки стабіліз
+ аційних відключень.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 15:52
+DESCRIPTION:⚠️ OFF ⟲ 16:20
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:677d7536-2eed-4b0f-932b-79612829ba08
+UID:7dd56283-95d8-4692-b2ca-322762b845b0
 SEQUENCE:0
-DTSTAMP:20261203T160115
+DTSTAMP:20261203T163013
 DTSTART;TZID=Europe/Kyiv:20261203T220000
 DTEND;TZID=Europe/Kyiv:20261204T000000
-SUMMARY:⚡️ ON ⟲ 15:52
+SUMMARY:⚠️ ON ⟲ 16:20
 DESCRIPTION:Електроенергія має бути в наявнос
- ті.
+ ті.\n\nЗагальне повідомлення ДТЕК (переві
+ рено 16:30):\nШановні клієнти!\n\nЗа розпоряд
+ женням НЕК Укренерго в Бориспільському\,
+  Броварському\, Бучанському та Вишгородс
+ ькому районах застосовуються екстрені в
+ ідключення.\nВ інших районах діють графі
+ ки стабілізаційних відключень.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 15:52
+DESCRIPTION:⚠️ ON ⟲ 16:20
 END:VALARM
 END:VEVENT
 END:VCALENDAR
