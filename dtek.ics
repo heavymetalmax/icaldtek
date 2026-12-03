@@ -6,34 +6,14 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:11e227e0-90ad-4a43-8bca-834ccf98268c
+UID:0a5fa3d2-2f2a-44e5-97db-bd339ab52a44
 SEQUENCE:0
-DTSTAMP:20261203T073011
-DTSTART;TZID=Europe/Kyiv:20261203T010000
-DTEND;TZID=Europe/Kyiv:20261203T080000
-SUMMARY:⚡️ ON ⟲ 07:19
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 07:30):\nШановні клієнти!\n\nЗа розпоряд
- женням НЕК Укренерго в Бучанському та Ви
- шгородському  районах застосовуються е
- кстрені відключення.\nВ інших районах ді
- ють графіки стабілізаційних відключень.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 07:19
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6ee0f52b-1d99-4b2d-b4e7-d8c0e91cd975
-SEQUENCE:0
-DTSTAMP:20261203T073011
+DTSTAMP:20261203T080014
 DTSTART;TZID=Europe/Kyiv:20261203T080000
 DTEND;TZID=Europe/Kyiv:20261203T140000
-SUMMARY:🚫 OFF ⟲ 07:19
+SUMMARY:🚫 OFF ⟲ 07:50
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 07:30):\nШа
+ не повідомлення ДТЕК (перевірено 08:00):\nШа
  новні клієнти!\n\nЗа розпорядженням НЕК У
  кренерго в Бучанському та Вишгородськом
  у  районах застосовуються екстрені від
@@ -42,19 +22,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 07:19
+DESCRIPTION:🚫 OFF ⟲ 07:50
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b04e6eb1-9eb0-42bb-832e-64e4a744f635
+UID:caf1c3e0-1d12-4e7f-bfcf-2cc94bde749d
 SEQUENCE:0
-DTSTAMP:20261203T073011
+DTSTAMP:20261203T080014
 DTSTART;TZID=Europe/Kyiv:20261203T140000
 DTEND;TZID=Europe/Kyiv:20261203T180000
-SUMMARY:⚡️ ON ⟲ 07:19
+SUMMARY:⚡️ ON ⟲ 07:50
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 07:30):\nШановні клієнти!\n\nЗа розпоряд
+ рено 08:00):\nШановні клієнти!\n\nЗа розпоряд
  женням НЕК Укренерго в Бучанському та Ви
  шгородському  районах застосовуються е
  кстрені відключення.\nВ інших районах ді
@@ -62,18 +42,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 07:19
+DESCRIPTION:⚡️ ON ⟲ 07:50
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a26fd703-5bad-43fc-a969-020977d15f86
+UID:f4c8d7fa-66d5-47e1-84a9-8569140437c7
 SEQUENCE:0
-DTSTAMP:20261203T073011
+DTSTAMP:20261203T080014
 DTSTART;TZID=Europe/Kyiv:20261203T180000
 DTEND;TZID=Europe/Kyiv:20261203T213000
-SUMMARY:🚫 OFF ⟲ 07:19
+SUMMARY:🚫 OFF ⟲ 07:50
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 07:30):\nШа
+ не повідомлення ДТЕК (перевірено 08:00):\nШа
  новні клієнти!\n\nЗа розпорядженням НЕК У
  кренерго в Бучанському та Вишгородськом
  у  районах застосовуються екстрені від
@@ -82,19 +62,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 07:19
+DESCRIPTION:🚫 OFF ⟲ 07:50
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3fa04eb9-7918-4f8a-8251-81231614a0a2
+UID:5aaf9de6-a344-405d-8eac-c442f0154ecb
 SEQUENCE:0
-DTSTAMP:20261203T073011
+DTSTAMP:20261203T080014
 DTSTART;TZID=Europe/Kyiv:20261203T213000
 DTEND;TZID=Europe/Kyiv:20261204T000000
-SUMMARY:⚡️ ON ⟲ 07:19
+SUMMARY:⚡️ ON ⟲ 07:50
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 07:30):\nШановні клієнти!\n\nЗа розпоряд
+ рено 08:00):\nШановні клієнти!\n\nЗа розпоряд
  женням НЕК Укренерго в Бучанському та Ви
  шгородському  районах застосовуються е
  кстрені відключення.\nВ інших районах ді
@@ -102,7 +82,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 07:19
+DESCRIPTION:⚡️ ON ⟲ 07:50
 END:VALARM
 END:VEVENT
 END:VCALENDAR
