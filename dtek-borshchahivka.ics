@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:171ecbdd-3663-4344-880e-7f7360d728fb
+UID:3085294c-3bb0-4bad-bf0a-86021674eb66
 SEQUENCE:0
-DTSTAMP:20261204T200021
+DTSTAMP:20261204T203016
 DTSTART;TZID=Europe/Kyiv:20261204T193000
 DTEND;TZID=Europe/Kyiv:20261205T000000
-SUMMARY:⚡️ ON ⟲ 19:50
+SUMMARY:⚡️ ON ⟲ 20:18
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 20:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 20:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 04.12 діють стабілізаційні в
  ідключення електроенергії.  \n\nБудь лас
  ка\, розумно споживайте електроенергію 
@@ -24,7 +24,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 19:50
+DESCRIPTION:⚡️ ON ⟲ 20:18
 END:VALARM
 END:VEVENT
 END:VCALENDAR
