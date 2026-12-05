@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:e0ecfb0e-6a56-4552-afd5-972e9db4d484
+UID:59561589-3951-4ac8-8203-81b3ea90481f
 SEQUENCE:0
-DTSTAMP:20261205T170013
+DTSTAMP:20261205T173016
 DTSTART;TZID=Europe/Kyiv:20261205T160000
 DTEND;TZID=Europe/Kyiv:20261205T220000
-SUMMARY:⚡️ ON ⟲ 16:50
+SUMMARY:⚡️ ON ⟲ 17:18
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 17:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 17:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 05.12 діють стабілізаційні ві
  дключення електроенергії.\n\nЧерез аварі
  ю в мережі знеструмлено частково Обухів
@@ -22,18 +22,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 16:50
+DESCRIPTION:⚡️ ON ⟲ 17:18
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:50a582f0-b86b-4e20-b75d-2ebd7c7b1578
+UID:b56ecf62-d378-4856-94b1-684d354cab4c
 SEQUENCE:0
-DTSTAMP:20261205T170013
+DTSTAMP:20261205T173016
 DTSTART;TZID=Europe/Kyiv:20261205T220000
 DTEND;TZID=Europe/Kyiv:20261206T000000
-SUMMARY:🚫 OFF ⟲ 16:50
+SUMMARY:🚫 OFF ⟲ 17:18
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 17:00):\nШа
+ не повідомлення ДТЕК (перевірено 17:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 05.12 діють стабілізаційні відключення е
  лектроенергії.\n\nЧерез аварію в мережі з
@@ -42,7 +42,7 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 16:50
+DESCRIPTION:🚫 OFF ⟲ 17:18
 END:VALARM
 END:VEVENT
 END:VCALENDAR
