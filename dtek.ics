@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:5129e424-7c51-41ac-9a46-a4fcbbdcfe75
+UID:bd48b1df-1c55-4889-857d-9b6cead69ea1
 SEQUENCE:0
-DTSTAMP:20261205T183013
+DTSTAMP:20261205T190014
 DTSTART;TZID=Europe/Kyiv:20261205T160000
 DTEND;TZID=Europe/Kyiv:20261205T220000
-SUMMARY:⚡️ ON ⟲ 18:22
+SUMMARY:⚡️ ON ⟲ 18:48
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 18:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 19:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 05.12 діють стабілізаційні ві
  дключення електроенергії.\n\nЧерез аварі
  ю в мережі знеструмлено частково Обухів
@@ -22,18 +22,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 18:22
+DESCRIPTION:⚡️ ON ⟲ 18:48
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5be6e0be-801e-44f2-b9ef-e5e69805eb03
+UID:3fdfbfb0-ec4b-41a4-bdd4-f1a7faacac55
 SEQUENCE:0
-DTSTAMP:20261205T183013
+DTSTAMP:20261205T190014
 DTSTART;TZID=Europe/Kyiv:20261205T220000
 DTEND;TZID=Europe/Kyiv:20261206T000000
-SUMMARY:🚫 OFF ⟲ 18:22
+SUMMARY:🚫 OFF ⟲ 18:48
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 18:30):\nШа
+ не повідомлення ДТЕК (перевірено 19:00):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 05.12 діють стабілізаційні відключення е
  лектроенергії.\n\nЧерез аварію в мережі з
@@ -42,7 +42,7 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 18:22
+DESCRIPTION:🚫 OFF ⟲ 18:48
 END:VALARM
 END:VEVENT
 END:VCALENDAR
