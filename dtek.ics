@@ -6,43 +6,45 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:a33fde9d-5783-4ddd-b950-da14a0b7b721
+UID:49db5ed2-740b-4161-8649-f6db8f948b6a
 SEQUENCE:0
-DTSTAMP:20261205T193014
+DTSTAMP:20261205T200014
 DTSTART;TZID=Europe/Kyiv:20261205T160000
 DTEND;TZID=Europe/Kyiv:20261205T220000
-SUMMARY:⚡️ ON ⟲ 19:18
+SUMMARY:⚡️ ON ⟲ 19:52
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 19:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 20:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 05.12 діють стабілізаційні ві
- дключення електроенергії.\n\nЧерез аварі
- ю в мережі знеструмлено частково Обухів
- ський район. Тут графіки не діють.
+ дключення електроенергії.  \n\nБудь ласк
+ а\, розумно споживайте електроенергію — 
+ це допоможе зменшити навантаження на ме
+ режу та уникнути екстрених відключень.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 19:18
+DESCRIPTION:⚡️ ON ⟲ 19:52
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2bf8caca-5ad7-4da2-a556-7fe046efcd74
+UID:4b560298-1995-4cc9-a64b-7a9e8e336ed8
 SEQUENCE:0
-DTSTAMP:20261205T193014
+DTSTAMP:20261205T200014
 DTSTART;TZID=Europe/Kyiv:20261205T220000
 DTEND;TZID=Europe/Kyiv:20261206T000000
-SUMMARY:🚫 OFF ⟲ 19:18
+SUMMARY:🚫 OFF ⟲ 19:52
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 19:30):\nШа
+ не повідомлення ДТЕК (перевірено 20:00):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 05.12 діють стабілізаційні відключення е
- лектроенергії.\n\nЧерез аварію в мережі з
- неструмлено частково Обухівський район
- . Тут графіки не діють.
+ лектроенергії.  \n\nБудь ласка\, розумно с
+ поживайте електроенергію — це допоможе 
+ зменшити навантаження на мережу та уник
+ нути екстрених відключень.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 19:18
+DESCRIPTION:🚫 OFF ⟲ 19:52
 END:VALARM
 END:VEVENT
 END:VCALENDAR
