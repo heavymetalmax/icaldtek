@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:82637c2b-31bc-495a-a455-f687c4d59e70
+UID:2183aa71-1f4d-427c-8797-1adf917f9d75
 SEQUENCE:0
-DTSTAMP:20261206T190014
+DTSTAMP:20261206T193016
 DTSTART;TZID=Europe/Kyiv:20261206T123000
 DTEND;TZID=Europe/Kyiv:20261206T200000
-SUMMARY:⚡️ ON ⟲ 18:52
+SUMMARY:⚡️ ON ⟲ 19:22
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 19:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 19:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 06.12 діють стабілізаційні в
  ідключення електроенергії.  \n\nЧерез ав
  арію в мережі знеструмлені частково Бро
@@ -23,18 +23,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 18:52
+DESCRIPTION:⚡️ ON ⟲ 19:22
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4fa91002-2a27-4ccb-ba26-8576263885dd
+UID:55d491a5-68e5-4e7d-90f0-a566aa98414d
 SEQUENCE:0
-DTSTAMP:20261206T190014
+DTSTAMP:20261206T193016
 DTSTART;TZID=Europe/Kyiv:20261206T200000
-DTEND;TZID=Europe/Kyiv:20261206T223000
-SUMMARY:🚫 OFF ⟲ 18:52
+DTEND;TZID=Europe/Kyiv:20261207T000000
+SUMMARY:🚫 OFF ⟲ 19:22
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 19:00):\nШа
+ не повідомлення ДТЕК (перевірено 19:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 06.12 діють стабілізаційні відключення 
  електроенергії.  \n\nЧерез аварію в мереж
@@ -44,28 +44,7 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 18:52
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f39a05fc-70d1-4ea6-b1bd-3b5b2d7dec4f
-SEQUENCE:0
-DTSTAMP:20261206T190014
-DTSTART;TZID=Europe/Kyiv:20261206T223000
-DTEND;TZID=Europe/Kyiv:20261207T000000
-SUMMARY:⚡️ ON ⟲ 18:52
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 19:00):\nШановні клієнти!\n\nЗа наказом Н
- ЕК Укренерго 06.12 діють стабілізаційні в
- ідключення електроенергії.  \n\nЧерез ав
- арію в мережі знеструмлені частково Бро
- варський та Бориспільський райони. Тут г
- рафіки не діють.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 18:52
+DESCRIPTION:🚫 OFF ⟲ 19:22
 END:VALARM
 END:VEVENT
 END:VCALENDAR
