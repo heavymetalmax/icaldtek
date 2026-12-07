@@ -6,34 +6,14 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:57a224b8-7911-4688-9716-b3cbcac57706
+UID:b1d0f913-7a49-491c-93d3-e5b62a4dba30
 SEQUENCE:0
-DTSTAMP:20261207T140016
-DTSTART;TZID=Europe/Kyiv:20261207T103000
-DTEND;TZID=Europe/Kyiv:20261207T163000
-SUMMARY:⚡️ ON ⟲ 13:52
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 14:00):\nШановні клієнти!\n\nЗа наказом Н
- ЕК Укренерго 07.12 діють стабілізаційні ві
- дключення електроенергії.\nЧерез аварію 
- в мережі знеструмлено частково Бориспіл
- ьський район. Тут графіки не діють.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 13:52
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:081d6f78-6924-4a80-b4a6-a6d7f0ae3fce
-SEQUENCE:0
-DTSTAMP:20261207T140016
-DTSTART;TZID=Europe/Kyiv:20261207T163000
-DTEND;TZID=Europe/Kyiv:20261207T220000
-SUMMARY:🚫 OFF ⟲ 13:52
+DTSTAMP:20261207T143015
+DTSTART;TZID=Europe/Kyiv:20261207T143000
+DTEND;TZID=Europe/Kyiv:20261207T213000
+SUMMARY:🚫 OFF ⟲ 14:22
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 14:00):\nШа
+ не повідомлення ДТЕК (перевірено 14:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 07.12 діють стабілізаційні відключення е
  лектроенергії.\nЧерез аварію в мережі зн
@@ -42,19 +22,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 13:52
+DESCRIPTION:🚫 OFF ⟲ 14:22
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5664b827-f256-4b81-a22e-bc395767622c
+UID:b2fb0d19-a6f3-4cff-9a76-68bc41b74ba0
 SEQUENCE:0
-DTSTAMP:20261207T140016
-DTSTART;TZID=Europe/Kyiv:20261207T220000
+DTSTAMP:20261207T143015
+DTSTART;TZID=Europe/Kyiv:20261207T213000
 DTEND;TZID=Europe/Kyiv:20261208T000000
-SUMMARY:⚡️ ON ⟲ 13:52
+SUMMARY:⚡️ ON ⟲ 14:22
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 14:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 14:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 07.12 діють стабілізаційні ві
  дключення електроенергії.\nЧерез аварію 
  в мережі знеструмлено частково Бориспіл
@@ -62,7 +42,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 13:52
+DESCRIPTION:⚡️ ON ⟲ 14:22
 END:VALARM
 END:VEVENT
 END:VCALENDAR
