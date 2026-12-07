@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:606daf05-4553-42d1-9c26-9bebfecd1609
+UID:4b720bd5-6e54-4cdb-be46-5661f22828b5
 SEQUENCE:0
-DTSTAMP:20261207T113013
+DTSTAMP:20261207T120014
 DTSTART;TZID=Europe/Kyiv:20261207T103000
 DTEND;TZID=Europe/Kyiv:20261207T163000
-SUMMARY:⚡️ ON ⟲ 11:20
+SUMMARY:⚡️ ON ⟲ 11:51
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 11:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 12:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 07.12 діють стабілізаційні ві
  дключення електроенергії.\nЧерез аварію 
  в мережі знеструмлено частково Бориспіл
@@ -22,18 +22,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 11:20
+DESCRIPTION:⚡️ ON ⟲ 11:51
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5ef9c13a-abbb-4447-b79c-d982b659a51d
+UID:d1a0812b-cbe0-4f8e-842d-0be5b59b3ac6
 SEQUENCE:0
-DTSTAMP:20261207T113013
+DTSTAMP:20261207T120014
 DTSTART;TZID=Europe/Kyiv:20261207T163000
 DTEND;TZID=Europe/Kyiv:20261207T220000
-SUMMARY:🚫 OFF ⟲ 11:20
+SUMMARY:🚫 OFF ⟲ 11:51
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 11:30):\nШа
+ не повідомлення ДТЕК (перевірено 12:00):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 07.12 діють стабілізаційні відключення е
  лектроенергії.\nЧерез аварію в мережі зн
@@ -42,19 +42,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 11:20
+DESCRIPTION:🚫 OFF ⟲ 11:51
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ec796b7c-f3d0-4aab-bf9d-f946bc221756
+UID:539f6cba-03cd-43df-8681-37d00773c23a
 SEQUENCE:0
-DTSTAMP:20261207T113013
+DTSTAMP:20261207T120014
 DTSTART;TZID=Europe/Kyiv:20261207T220000
 DTEND;TZID=Europe/Kyiv:20261208T000000
-SUMMARY:⚡️ ON ⟲ 11:20
+SUMMARY:⚡️ ON ⟲ 11:51
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 11:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 12:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 07.12 діють стабілізаційні ві
  дключення електроенергії.\nЧерез аварію 
  в мережі знеструмлено частково Бориспіл
@@ -62,7 +62,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 11:20
+DESCRIPTION:⚡️ ON ⟲ 11:51
 END:VALARM
 END:VEVENT
 END:VCALENDAR
