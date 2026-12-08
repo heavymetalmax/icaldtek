@@ -6,35 +6,14 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:d1c648e2-0f26-435e-8593-81084ff91963
+UID:6b6f735c-79e4-44db-8f97-aad97e61df66
 SEQUENCE:0
-DTSTAMP:20261208T020014
-DTSTART;TZID=Europe/Kyiv:20261208T000000
-DTEND;TZID=Europe/Kyiv:20261208T023000
-SUMMARY:⚠️ ON ⟲ 01:47
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 02:00):\nШановні клієнти!\n\nЗа наказом Н
- ЕК Укренерго сьогодні 08.12 діють стабіліз
- аційні відключення електроенергії.  \n\n
- Через аварію в мережі знеструмлено част
- ково Бориспільський район. Тут графіки н
- е діють.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚠️ ON ⟲ 01:47
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:8bd97456-c8b4-41ca-ab25-879be42d572f
-SEQUENCE:0
-DTSTAMP:20261208T020014
+DTSTAMP:20261208T023011
 DTSTART;TZID=Europe/Kyiv:20261208T023000
-DTEND;TZID=Europe/Kyiv:20261208T083000
-SUMMARY:⚠️ OFF ⟲ 01:47
+DTEND;TZID=Europe/Kyiv:20261208T063000
+SUMMARY:⚠️ OFF ⟲ 02:19
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 02:00):\nШа
+ не повідомлення ДТЕК (перевірено 02:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о сьогодні 08.12 діють стабілізаційні відк
  лючення електроенергії.  \n\nЧерез аварі
@@ -43,19 +22,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚠️ OFF ⟲ 01:47
+DESCRIPTION:⚠️ OFF ⟲ 02:19
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bfead915-0e09-445b-aef7-569eaa107391
+UID:e8e07e80-f3d3-4650-89ef-9ce621b60416
 SEQUENCE:0
-DTSTAMP:20261208T020014
-DTSTART;TZID=Europe/Kyiv:20261208T083000
+DTSTAMP:20261208T023011
+DTSTART;TZID=Europe/Kyiv:20261208T063000
 DTEND;TZID=Europe/Kyiv:20261208T140000
-SUMMARY:⚠️ ON ⟲ 01:47
+SUMMARY:⚠️ ON ⟲ 02:19
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 02:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 02:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго сьогодні 08.12 діють стабіліз
  аційні відключення електроенергії.  \n\n
  Через аварію в мережі знеструмлено част
@@ -64,18 +43,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚠️ ON ⟲ 01:47
+DESCRIPTION:⚠️ ON ⟲ 02:19
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1b8c6e9b-7cb5-4c51-9c31-5067bf41a416
+UID:a98d1d76-d628-4e8e-891c-8be8a04df387
 SEQUENCE:0
-DTSTAMP:20261208T020014
+DTSTAMP:20261208T023011
 DTSTART;TZID=Europe/Kyiv:20261208T140000
 DTEND;TZID=Europe/Kyiv:20261208T200000
-SUMMARY:⚠️ OFF ⟲ 01:47
+SUMMARY:⚠️ OFF ⟲ 02:19
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 02:00):\nШа
+ не повідомлення ДТЕК (перевірено 02:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о сьогодні 08.12 діють стабілізаційні відк
  лючення електроенергії.  \n\nЧерез аварі
@@ -84,19 +63,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚠️ OFF ⟲ 01:47
+DESCRIPTION:⚠️ OFF ⟲ 02:19
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7240c28b-cb8c-4172-9fd8-3f949debdd6c
+UID:808f5f63-dfa1-4f6c-a3ac-77fa0cb0fd33
 SEQUENCE:0
-DTSTAMP:20261208T020014
+DTSTAMP:20261208T023011
 DTSTART;TZID=Europe/Kyiv:20261208T200000
 DTEND;TZID=Europe/Kyiv:20261209T000000
-SUMMARY:⚠️ ON ⟲ 01:47
+SUMMARY:⚠️ ON ⟲ 02:19
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 02:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 02:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго сьогодні 08.12 діють стабіліз
  аційні відключення електроенергії.  \n\n
  Через аварію в мережі знеструмлено част
@@ -105,7 +84,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚠️ ON ⟲ 01:47
+DESCRIPTION:⚠️ ON ⟲ 02:19
 END:VALARM
 END:VEVENT
 END:VCALENDAR
