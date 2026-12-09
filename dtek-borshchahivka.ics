@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:e27a493e-a596-4f44-b946-452de780bf7f
+UID:e279a795-26f5-4a56-bbd0-754a81cf34ee
 SEQUENCE:0
-DTSTAMP:20261209T030016
+DTSTAMP:20261209T033013
 DTSTART;TZID=Europe/Kyiv:20261209T003000
 DTEND;TZID=Europe/Kyiv:20261209T090000
-SUMMARY:⚡️ ON ⟲ 02:50
+SUMMARY:⚡️ ON ⟲ 03:18
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 03:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 03:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 09.12 діють стабілізаційні ві
  дключення електроенергії.  \n\nБудь ласк
  а\, розумно споживайте електроенергію — 
@@ -23,18 +23,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 02:50
+DESCRIPTION:⚡️ ON ⟲ 03:18
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9b364ecf-8b50-4769-90c2-bddb988eaaa8
+UID:4a2f6871-e27e-43c0-be4f-6d75d77d0de6
 SEQUENCE:0
-DTSTAMP:20261209T030016
+DTSTAMP:20261209T033013
 DTSTART;TZID=Europe/Kyiv:20261209T090000
 DTEND;TZID=Europe/Kyiv:20261209T143000
-SUMMARY:🚫 OFF ⟲ 02:50
+SUMMARY:🚫 OFF ⟲ 03:18
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 03:00):\nШа
+ не повідомлення ДТЕК (перевірено 03:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 09.12 діють стабілізаційні відключення е
  лектроенергії.  \n\nБудь ласка\, розумно с
@@ -44,19 +44,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 02:50
+DESCRIPTION:🚫 OFF ⟲ 03:18
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:44f3899f-8279-421c-b059-aab7f8f6af60
+UID:ccfdc95b-d19c-436c-9405-8eb20eaf0d8e
 SEQUENCE:0
-DTSTAMP:20261209T030016
+DTSTAMP:20261209T033013
 DTSTART;TZID=Europe/Kyiv:20261209T143000
 DTEND;TZID=Europe/Kyiv:20261209T193000
-SUMMARY:⚡️ ON ⟲ 02:50
+SUMMARY:⚡️ ON ⟲ 03:18
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 03:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 03:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 09.12 діють стабілізаційні ві
  дключення електроенергії.  \n\nБудь ласк
  а\, розумно споживайте електроенергію — 
@@ -65,18 +65,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 02:50
+DESCRIPTION:⚡️ ON ⟲ 03:18
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:cbd46946-2bc7-433b-9c3b-1c79f141d852
+UID:ea1c22c1-9084-41e4-b3de-8555dcc8ca69
 SEQUENCE:0
-DTSTAMP:20261209T030016
+DTSTAMP:20261209T033013
 DTSTART;TZID=Europe/Kyiv:20261209T193000
 DTEND;TZID=Europe/Kyiv:20261210T000000
-SUMMARY:🚫 OFF ⟲ 02:50
+SUMMARY:🚫 OFF ⟲ 03:18
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 03:00):\nШа
+ не повідомлення ДТЕК (перевірено 03:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 09.12 діють стабілізаційні відключення е
  лектроенергії.  \n\nБудь ласка\, розумно с
@@ -86,7 +86,7 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 02:50
+DESCRIPTION:🚫 OFF ⟲ 03:18
 END:VALARM
 END:VEVENT
 END:VCALENDAR
