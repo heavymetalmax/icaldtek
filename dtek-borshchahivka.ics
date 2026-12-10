@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:a3a69afa-33e3-4247-93f3-202487ef6c27
+UID:58239b88-a2f7-498a-8ee9-5a0148e9006d
 SEQUENCE:0
-DTSTAMP:20261210T143013
+DTSTAMP:20261210T150015
 DTSTART;TZID=Europe/Kyiv:20261210T110000
 DTEND;TZID=Europe/Kyiv:20261210T170000
-SUMMARY:⚠️ ON ⟲ 14:21
+SUMMARY:⚠️ ON ⟲ 14:52
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 14:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 15:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 10.12 діють стабілізаційні ві
  дключення електроенергії.  \n\nЧерез ава
  рію в мережі знеструмлені частково Буча
@@ -24,18 +24,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚠️ ON ⟲ 14:21
+DESCRIPTION:⚠️ ON ⟲ 14:52
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9a0b1d42-2043-4733-ae33-2b1fc9fae8c3
+UID:fac1bd06-c6a1-429d-bafd-b612b5befc7e
 SEQUENCE:0
-DTSTAMP:20261210T143013
+DTSTAMP:20261210T150015
 DTSTART;TZID=Europe/Kyiv:20261210T170000
 DTEND;TZID=Europe/Kyiv:20261210T220000
-SUMMARY:⚠️ OFF ⟲ 14:21
+SUMMARY:⚠️ OFF ⟲ 14:52
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 14:30):\nШа
+ не повідомлення ДТЕК (перевірено 15:00):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 10.12 діють стабілізаційні відключення е
  лектроенергії.  \n\nЧерез аварію в мережі
@@ -45,19 +45,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚠️ OFF ⟲ 14:21
+DESCRIPTION:⚠️ OFF ⟲ 14:52
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fe730582-597e-48d1-8600-3901ff73779d
+UID:304317ef-35d6-465e-a3f1-1b269d6e03f7
 SEQUENCE:0
-DTSTAMP:20261210T143013
+DTSTAMP:20261210T150015
 DTSTART;TZID=Europe/Kyiv:20261210T220000
 DTEND;TZID=Europe/Kyiv:20261211T000000
-SUMMARY:⚠️ ON ⟲ 14:21
+SUMMARY:⚠️ ON ⟲ 14:52
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 14:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 15:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 10.12 діють стабілізаційні ві
  дключення електроенергії.  \n\nЧерез ава
  рію в мережі знеструмлені частково Буча
@@ -67,7 +67,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚠️ ON ⟲ 14:21
+DESCRIPTION:⚠️ ON ⟲ 14:52
 END:VALARM
 END:VEVENT
 END:VCALENDAR
