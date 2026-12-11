@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:94be2770-1017-44a8-893b-a983e1fa9209
+UID:2873b762-5201-4fc9-b87b-70aff772dd8a
 SEQUENCE:0
-DTSTAMP:20261211T213012
+DTSTAMP:20261211T220014
 DTSTART;TZID=Europe/Kyiv:20261211T193000
-DTEND;TZID=Europe/Kyiv:20261212T000000
-SUMMARY:⚡️ ON ⟲ 21:19
+DTEND;TZID=Europe/Kyiv:20261212T010000
+SUMMARY:⚡️ ON ⟲ 21:50
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 21:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 22:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 11.12 діють стабілізаційні ві
  дключення електроенергії.  \n\nБудь ласк
  а\, розумно споживайте електроенергію — 
@@ -23,7 +23,112 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 21:19
+DESCRIPTION:⚡️ ON ⟲ 21:50
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0475b35e-e6fd-44ad-ab53-9c103a0deea1
+SEQUENCE:0
+DTSTAMP:20261211T220014
+DTSTART;TZID=Europe/Kyiv:20261212T010000
+DTEND;TZID=Europe/Kyiv:20261212T050000
+SUMMARY:🚫 OFF ⟲ 21:50
+DESCRIPTION:Відключення за графіком.\n\nЗагаль
+ не повідомлення ДТЕК (перевірено 22:00):\nШа
+ новні клієнти!\n\nЗа наказом НЕК Укренерг
+ о 11.12 діють стабілізаційні відключення е
+ лектроенергії.  \n\nБудь ласка\, розумно с
+ поживайте електроенергію — це допоможе 
+ зменшити навантаження на мережу та уник
+ нути екстрених відключень.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚫 OFF ⟲ 21:50
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62b78444-916f-4401-9e2a-9d8b0f031fe3
+SEQUENCE:0
+DTSTAMP:20261211T220014
+DTSTART;TZID=Europe/Kyiv:20261212T050000
+DTEND;TZID=Europe/Kyiv:20261212T123000
+SUMMARY:⚡️ ON ⟲ 21:50
+DESCRIPTION:Електроенергія має бути в наявнос
+ ті.\n\nЗагальне повідомлення ДТЕК (переві
+ рено 22:00):\nШановні клієнти!\n\nЗа наказом Н
+ ЕК Укренерго 11.12 діють стабілізаційні ві
+ дключення електроенергії.  \n\nБудь ласк
+ а\, розумно споживайте електроенергію — 
+ це допоможе зменшити навантаження на ме
+ режу та уникнути екстрених відключень.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:⚡️ ON ⟲ 21:50
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a46a321-ac94-4701-9a96-0f3f667d8876
+SEQUENCE:0
+DTSTAMP:20261211T220014
+DTSTART;TZID=Europe/Kyiv:20261212T123000
+DTEND;TZID=Europe/Kyiv:20261212T183000
+SUMMARY:🚫 OFF ⟲ 21:50
+DESCRIPTION:Відключення за графіком.\n\nЗагаль
+ не повідомлення ДТЕК (перевірено 22:00):\nШа
+ новні клієнти!\n\nЗа наказом НЕК Укренерг
+ о 11.12 діють стабілізаційні відключення е
+ лектроенергії.  \n\nБудь ласка\, розумно с
+ поживайте електроенергію — це допоможе 
+ зменшити навантаження на мережу та уник
+ нути екстрених відключень.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚫 OFF ⟲ 21:50
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f3afafc2-e259-472f-bde9-7d2729d3439f
+SEQUENCE:0
+DTSTAMP:20261211T220014
+DTSTART;TZID=Europe/Kyiv:20261212T183000
+DTEND;TZID=Europe/Kyiv:20261212T223000
+SUMMARY:⚡️ ON ⟲ 21:50
+DESCRIPTION:Електроенергія має бути в наявнос
+ ті.\n\nЗагальне повідомлення ДТЕК (переві
+ рено 22:00):\nШановні клієнти!\n\nЗа наказом Н
+ ЕК Укренерго 11.12 діють стабілізаційні ві
+ дключення електроенергії.  \n\nБудь ласк
+ а\, розумно споживайте електроенергію — 
+ це допоможе зменшити навантаження на ме
+ режу та уникнути екстрених відключень.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:⚡️ ON ⟲ 21:50
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cd0ddcd7-034f-4ddf-b03b-1d845f700519
+SEQUENCE:0
+DTSTAMP:20261211T220014
+DTSTART;TZID=Europe/Kyiv:20261212T223000
+DTEND;TZID=Europe/Kyiv:20261213T000000
+SUMMARY:🚫 OFF ⟲ 21:50
+DESCRIPTION:Відключення за графіком.\n\nЗагаль
+ не повідомлення ДТЕК (перевірено 22:00):\nШа
+ новні клієнти!\n\nЗа наказом НЕК Укренерг
+ о 11.12 діють стабілізаційні відключення е
+ лектроенергії.  \n\nБудь ласка\, розумно с
+ поживайте електроенергію — це допоможе 
+ зменшити навантаження на мережу та уник
+ нути екстрених відключень.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚫 OFF ⟲ 21:50
 END:VALARM
 END:VEVENT
 END:VCALENDAR
