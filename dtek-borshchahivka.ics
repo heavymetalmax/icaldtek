@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:02ae09fe-e527-42fe-9001-974ee8cf32ef
+UID:a2110b45-5c40-4ec8-b966-c71e842bbf41
 SEQUENCE:0
-DTSTAMP:20261211T143016
+DTSTAMP:20261211T150015
 DTSTART;TZID=Europe/Kyiv:20261211T083000
-DTEND;TZID=Europe/Kyiv:20261211T150000
-SUMMARY:⚡️ ON ⟲ 14:19
+DTEND;TZID=Europe/Kyiv:20261211T160000
+SUMMARY:⚡️ ON ⟲ 14:48
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 14:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 15:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 11.12 діють стабілізаційні ві
  дключення електроенергії.  \n\nБудь ласк
  а\, розумно споживайте електроенергію — 
@@ -23,18 +23,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 14:19
+DESCRIPTION:⚡️ ON ⟲ 14:48
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ae3890b2-a1d0-4d38-a802-9615454b94ad
+UID:369b5058-5383-4ff3-8795-b10001e1c72c
 SEQUENCE:0
-DTSTAMP:20261211T143016
-DTSTART;TZID=Europe/Kyiv:20261211T150000
+DTSTAMP:20261211T150015
+DTSTART;TZID=Europe/Kyiv:20261211T160000
 DTEND;TZID=Europe/Kyiv:20261211T200000
-SUMMARY:🚫 OFF ⟲ 14:19
+SUMMARY:🚫 OFF ⟲ 14:48
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 14:30):\nШа
+ не повідомлення ДТЕК (перевірено 15:00):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 11.12 діють стабілізаційні відключення е
  лектроенергії.  \n\nБудь ласка\, розумно с
@@ -44,19 +44,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 14:19
+DESCRIPTION:🚫 OFF ⟲ 14:48
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:023c0966-48e0-49a4-b6bd-be26ad908e88
+UID:c3752660-22eb-4382-a3d5-1e62877c855a
 SEQUENCE:0
-DTSTAMP:20261211T143016
+DTSTAMP:20261211T150015
 DTSTART;TZID=Europe/Kyiv:20261211T200000
 DTEND;TZID=Europe/Kyiv:20261212T000000
-SUMMARY:⚡️ ON ⟲ 14:19
+SUMMARY:⚡️ ON ⟲ 14:48
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 14:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 15:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 11.12 діють стабілізаційні ві
  дключення електроенергії.  \n\nБудь ласк
  а\, розумно споживайте електроенергію — 
@@ -65,7 +65,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 14:19
+DESCRIPTION:⚡️ ON ⟲ 14:48
 END:VALARM
 END:VEVENT
 END:VCALENDAR
