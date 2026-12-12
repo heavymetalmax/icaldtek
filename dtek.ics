@@ -6,35 +6,14 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:9cc781fd-76c1-4ede-94e8-52cdfd4acb5f
+UID:918caad5-c7ba-4d59-952a-e8b1f0a5529a
 SEQUENCE:0
-DTSTAMP:20261212T220015
-DTSTART;TZID=Europe/Kyiv:20261212T183000
-DTEND;TZID=Europe/Kyiv:20261212T223000
-SUMMARY:⚡️ ON ⟲ 21:48
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 22:00):\nШановні клієнти!\n\nЗа наказом Н
- ЕК Укренерго12.12 діють стабілізаційні ві
- дключення електроенергії.\n\nЗа розпоряд
- женням НЕК Укренерго в частині Бучанськ
- ого та Обухівського районів застосовую
- ться екстрені відключення.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 21:48
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eae8be48-b55c-4e8e-ac9a-639370d16c9a
-SEQUENCE:0
-DTSTAMP:20261212T220015
+DTSTAMP:20261212T223015
 DTSTART;TZID=Europe/Kyiv:20261212T223000
 DTEND;TZID=Europe/Kyiv:20261213T000000
-SUMMARY:🚫 OFF ⟲ 21:48
+SUMMARY:🚫 OFF ⟲ 22:20
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 22:00):\nШа
+ не повідомлення ДТЕК (перевірено 22:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о12.12 діють стабілізаційні відключення е
  лектроенергії.\n\nЗа розпорядженням НЕК У
@@ -44,7 +23,112 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 21:48
+DESCRIPTION:🚫 OFF ⟲ 22:20
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2191d810-f19f-48ba-ae2d-31e9fa997287
+SEQUENCE:0
+DTSTAMP:20261212T223015
+DTSTART;TZID=Europe/Kyiv:20261213T000000
+DTEND;TZID=Europe/Kyiv:20261213T090000
+SUMMARY:⚡️ ON ⟲ 22:20
+DESCRIPTION:Електроенергія має бути в наявнос
+ ті.\n\nЗагальне повідомлення ДТЕК (переві
+ рено 22:30):\nШановні клієнти!\n\nЗа наказом Н
+ ЕК Укренерго12.12 діють стабілізаційні ві
+ дключення електроенергії.\n\nЗа розпоряд
+ женням НЕК Укренерго в частині Бучанськ
+ ого та Обухівського районів застосовую
+ ться екстрені відключення.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:⚡️ ON ⟲ 22:20
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31b52b7e-a1f5-40f5-9acf-0bbc64df8790
+SEQUENCE:0
+DTSTAMP:20261212T223015
+DTSTART;TZID=Europe/Kyiv:20261213T090000
+DTEND;TZID=Europe/Kyiv:20261213T143000
+SUMMARY:🚫 OFF ⟲ 22:20
+DESCRIPTION:Відключення за графіком.\n\nЗагаль
+ не повідомлення ДТЕК (перевірено 22:30):\nШа
+ новні клієнти!\n\nЗа наказом НЕК Укренерг
+ о12.12 діють стабілізаційні відключення е
+ лектроенергії.\n\nЗа розпорядженням НЕК У
+ кренерго в частині Бучанського та Обухі
+ вського районів застосовуються екстрен
+ і відключення.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚫 OFF ⟲ 22:20
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b8e235d-89b8-4b08-b257-497eb05f6fb1
+SEQUENCE:0
+DTSTAMP:20261212T223015
+DTSTART;TZID=Europe/Kyiv:20261213T143000
+DTEND;TZID=Europe/Kyiv:20261213T183000
+SUMMARY:⚡️ ON ⟲ 22:20
+DESCRIPTION:Електроенергія має бути в наявнос
+ ті.\n\nЗагальне повідомлення ДТЕК (переві
+ рено 22:30):\nШановні клієнти!\n\nЗа наказом Н
+ ЕК Укренерго12.12 діють стабілізаційні ві
+ дключення електроенергії.\n\nЗа розпоряд
+ женням НЕК Укренерго в частині Бучанськ
+ ого та Обухівського районів застосовую
+ ться екстрені відключення.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:⚡️ ON ⟲ 22:20
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1317abaf-dcef-4356-a668-e92263a02f68
+SEQUENCE:0
+DTSTAMP:20261212T223015
+DTSTART;TZID=Europe/Kyiv:20261213T183000
+DTEND;TZID=Europe/Kyiv:20261213T230000
+SUMMARY:🚫 OFF ⟲ 22:20
+DESCRIPTION:Відключення за графіком.\n\nЗагаль
+ не повідомлення ДТЕК (перевірено 22:30):\nШа
+ новні клієнти!\n\nЗа наказом НЕК Укренерг
+ о12.12 діють стабілізаційні відключення е
+ лектроенергії.\n\nЗа розпорядженням НЕК У
+ кренерго в частині Бучанського та Обухі
+ вського районів застосовуються екстрен
+ і відключення.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚫 OFF ⟲ 22:20
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d2706de6-193f-471c-b965-5e9bd8cb9913
+SEQUENCE:0
+DTSTAMP:20261212T223015
+DTSTART;TZID=Europe/Kyiv:20261213T230000
+DTEND;TZID=Europe/Kyiv:20261214T000000
+SUMMARY:⚡️ ON ⟲ 22:20
+DESCRIPTION:Електроенергія має бути в наявнос
+ ті.\n\nЗагальне повідомлення ДТЕК (переві
+ рено 22:30):\nШановні клієнти!\n\nЗа наказом Н
+ ЕК Укренерго12.12 діють стабілізаційні ві
+ дключення електроенергії.\n\nЗа розпоряд
+ женням НЕК Укренерго в частині Бучанськ
+ ого та Обухівського районів застосовую
+ ться екстрені відключення.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:⚡️ ON ⟲ 22:20
 END:VALARM
 END:VEVENT
 END:VCALENDAR
