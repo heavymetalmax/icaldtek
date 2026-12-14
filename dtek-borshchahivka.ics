@@ -6,34 +6,14 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:a3801488-93bc-4927-8560-c5866747798d
+UID:e58fc16d-dafe-468e-bd57-ea96e6689dc5
 SEQUENCE:0
-DTSTAMP:20261214T160017
-DTSTART;TZID=Europe/Kyiv:20261214T123000
-DTEND;TZID=Europe/Kyiv:20261214T163000
-SUMMARY:⚠️ ON ⟲ 15:50
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 16:00):\nШановні клієнти!\n\nЗа наказом Н
- ЕК Укренерго 14.12 діють стабілізаційні в
- ідключення електроенергії.\n\nВ частині Б
- учанського району застосовуються екстр
- ені відключення.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚠️ ON ⟲ 15:50
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a4caf19e-574e-4d86-9fb8-712e6ce9ce50
-SEQUENCE:0
-DTSTAMP:20261214T160017
+DTSTAMP:20261214T163015
 DTSTART;TZID=Europe/Kyiv:20261214T163000
 DTEND;TZID=Europe/Kyiv:20261214T220000
-SUMMARY:⚠️ OFF ⟲ 15:50
+SUMMARY:⚠️ OFF ⟲ 16:20
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 16:00):\nШа
+ не повідомлення ДТЕК (перевірено 16:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 14.12 діють стабілізаційні відключення 
  електроенергії.\n\nВ частині Бучанського 
@@ -42,19 +22,19 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚠️ OFF ⟲ 15:50
+DESCRIPTION:⚠️ OFF ⟲ 16:20
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5ba416b3-d8d9-4159-93f9-af41239dfead
+UID:2b6dc044-8e80-4c70-8728-e69b44d0af11
 SEQUENCE:0
-DTSTAMP:20261214T160017
+DTSTAMP:20261214T163015
 DTSTART;TZID=Europe/Kyiv:20261214T220000
 DTEND;TZID=Europe/Kyiv:20261215T000000
-SUMMARY:⚠️ ON ⟲ 15:50
+SUMMARY:⚠️ ON ⟲ 16:20
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 16:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 16:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 14.12 діють стабілізаційні в
  ідключення електроенергії.\n\nВ частині Б
  учанського району застосовуються екстр
@@ -62,7 +42,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚠️ ON ⟲ 15:50
+DESCRIPTION:⚠️ ON ⟲ 16:20
 END:VALARM
 END:VEVENT
 END:VCALENDAR
