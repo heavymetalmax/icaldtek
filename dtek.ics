@@ -6,63 +6,26 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:48c19511-f4bb-4702-a43d-4322ea957c79
+UID:d4329470-37e4-488c-9c35-deb92dda6fd6
 SEQUENCE:0
-DTSTAMP:20261215T180016
-DTSTART;TZID=Europe/Kyiv:20261215T163000
-DTEND;TZID=Europe/Kyiv:20261215T183000
-SUMMARY:⚡️ ON ⟲ 17:50
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 18:00):\nШановні клієнти!\n\nЗа наказом Н
- ЕК Укренерго 15.12 діють стабілізаційні в
- ідключення електроенергії.\n\nВ частині Б
- учанського району застосовуються екстр
- ені відключення.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 17:50
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:480d3fc9-b67a-4ead-ad83-43907546f538
-SEQUENCE:0
-DTSTAMP:20261215T180016
-DTSTART;TZID=Europe/Kyiv:20261215T183000
-DTEND;TZID=Europe/Kyiv:20261215T200000
-SUMMARY:🚫 OFF ⟲ 17:50
-DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 18:00):\nШа
- новні клієнти!\n\nЗа наказом НЕК Укренерг
- о 15.12 діють стабілізаційні відключення 
- електроенергії.\n\nВ частині Бучанського 
- району застосовуються екстрені відключ
- ення.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 17:50
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6e5985b9-92b2-4299-929a-71c3423c4819
-SEQUENCE:0
-DTSTAMP:20261215T180016
-DTSTART;TZID=Europe/Kyiv:20261215T200000
+DTSTAMP:20261215T200111
+DTSTART;TZID=Europe/Kyiv:20261215T190000
 DTEND;TZID=Europe/Kyiv:20261216T000000
-SUMMARY:⚡️ ON ⟲ 17:50
+SUMMARY:🚨 ON ⟲ 19:52
 DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 18:00):\nШановні клієнти!\n\nЗа наказом Н
- ЕК Укренерго 15.12 діють стабілізаційні в
- ідключення електроенергії.\n\nВ частині Б
- учанського району застосовуються екстр
- ені відключення.
+ ті.\n\nПовідомлення за адресою (оновлено 19
+ :52):\nПричина: Аварійні ремонтні роботи\nЧ
+ ас початку – 18:26 15.12.2026\nОрієнтовний час в
+ ідновлення – до 23:00 15.12.2026\n\nЗагальне пов
+ ідомлення ДТЕК (перевірено 20:01):\nШановні 
+ клієнти!\n\nЗа наказом НЕК Укренерго 15.12 д
+ іють стабілізаційні відключення електр
+ оенергії.\n\nВ частині Бучанського району
+  застосовуються екстрені відключення.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 17:50
+DESCRIPTION:🚨 ON ⟲ 19:52
 END:VALARM
 END:VEVENT
 END:VCALENDAR
