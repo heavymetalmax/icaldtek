@@ -6,15 +6,15 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:0620d890-7f49-4b7f-865c-b2c8e371428b
+UID:2bfb1fe2-50b8-4cd1-976a-134d41f2e910
 SEQUENCE:0
-DTSTAMP:20261215T203015
+DTSTAMP:20261215T210016
 DTSTART;TZID=Europe/Kyiv:20261215T190000
 DTEND;TZID=Europe/Kyiv:20261216T000000
-SUMMARY:⚡️ ON ⟲ 20:19
+SUMMARY:⚡️ ON ⟲ 20:48
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 20:30):\nШановні клієнти!\n\nЗа наказом Н
+ рено 21:00):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 15.12 діють стабілізаційні в
  ідключення електроенергії.\n\nВ частині Б
  учанського району застосовуються екстр
@@ -22,7 +22,7 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 20:19
+DESCRIPTION:⚡️ ON ⟲ 20:48
 END:VALARM
 END:VEVENT
 END:VCALENDAR
