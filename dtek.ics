@@ -6,35 +6,15 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:a3d362ad-b664-4253-b98d-2cfc50af8a8f
+UID:4a0e2a81-d7d9-4415-8b1f-d3d993bd0476
 SEQUENCE:0
-DTSTAMP:20261216T100015
-DTSTART;TZID=Europe/Kyiv:20261216T100000
-DTEND;TZID=Europe/Kyiv:20261216T163000
-SUMMARY:🚫 OFF ⟲ 09:46
-DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 10:00):\nШа
- новні клієнти!\n\nЗа наказом НЕК Укренерг
- о 16.12 діють стабілізаційні відключення 
- електроенергії.\n\nВ частині Бучанського 
- району застосовуються екстрені відключ
- ення.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 09:46
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f0e1fd4d-8898-4b1a-a3bd-9e098fd863b7
-SEQUENCE:0
-DTSTAMP:20261216T100015
-DTSTART;TZID=Europe/Kyiv:20261216T163000
+DTSTAMP:20261216T173018
+DTSTART;TZID=Europe/Kyiv:20261216T170000
 DTEND;TZID=Europe/Kyiv:20261216T213000
-SUMMARY:⚡️ ON ⟲ 09:46
+SUMMARY:⚡️ ON ⟲ 17:18
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 10:00):\nШановні клієнти!\n\nЗа наказом Н
+ рено 17:30):\nШановні клієнти!\n\nЗа наказом Н
  ЕК Укренерго 16.12 діють стабілізаційні в
  ідключення електроенергії.\n\nВ частині Б
  учанського району застосовуються екстр
@@ -42,18 +22,18 @@ DESCRIPTION:Електроенергія має бути в наявнос
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 09:46
+DESCRIPTION:⚡️ ON ⟲ 17:18
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3aab8976-7692-4b1c-af55-20462454c27a
+UID:33a0ffe5-028d-4eb9-8ec3-81783b191020
 SEQUENCE:0
-DTSTAMP:20261216T100015
+DTSTAMP:20261216T173018
 DTSTART;TZID=Europe/Kyiv:20261216T213000
 DTEND;TZID=Europe/Kyiv:20261217T000000
-SUMMARY:🚫 OFF ⟲ 09:46
+SUMMARY:🚫 OFF ⟲ 17:18
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 10:00):\nШа
+ не повідомлення ДТЕК (перевірено 17:30):\nШа
  новні клієнти!\n\nЗа наказом НЕК Укренерг
  о 16.12 діють стабілізаційні відключення 
  електроенергії.\n\nВ частині Бучанського 
@@ -62,7 +42,7 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 09:46
+DESCRIPTION:🚫 OFF ⟲ 17:18
 END:VALARM
 END:VEVENT
 END:VCALENDAR
