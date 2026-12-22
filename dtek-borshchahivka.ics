@@ -6,22 +6,22 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:1d1ac672-9b65-42c8-8b46-1f3c3f49a5d3
+UID:a93edbf3-ddbe-4322-a373-c1b3112ba821
 SEQUENCE:0
-DTSTAMP:20261222T193016
+DTSTAMP:20261222T200017
 DTSTART;TZID=Europe/Kyiv:20261222T183000
 DTEND;TZID=Europe/Kyiv:20261223T000000
-SUMMARY:⚡️ ON ⟲ 19:17
+SUMMARY:⚡️ ON ⟲ 19:49
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 19:30):\nШановні клієнти!\n\nМи проводим
+ рено 20:00):\nШановні клієнти!\n\nМи проводим
  о технічні роботи\, деякі сервіси тимчас
  ово недоступні. Повідомляйте про відсут
  ність світла в чат-боті Viber або Telegram
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 19:17
+DESCRIPTION:⚡️ ON ⟲ 19:49
 END:VALARM
 END:VEVENT
 END:VCALENDAR
