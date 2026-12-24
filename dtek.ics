@@ -6,33 +6,33 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:a309a8c9-9323-4ff7-862c-fefdf6315cf7
+UID:ad700938-93de-47d0-8dc8-17704b3a4039
 SEQUENCE:0
-DTSTAMP:20261224T033016
+DTSTAMP:20261224T040014
 DTSTART;TZID=Europe/Kyiv:20261224T003000
 DTEND;TZID=Europe/Kyiv:20261224T080000
-SUMMARY:⚡️ ON ⟲ 03:19
+SUMMARY:⚡️ ON ⟲ 03:49
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 03:30):\nШановні клієнти!\n\nМи проводим
+ рено 04:00):\nШановні клієнти!\n\nМи проводим
  о технічні роботи\, деякі сервіси тимчас
  ово недоступні. Повідомляйте про відсут
  ність світла в чат-боті Viber або Telegram
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 03:19
+DESCRIPTION:⚡️ ON ⟲ 03:49
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a12e91f6-a87b-48b5-82e0-e553095eef26
+UID:625aaaf6-667b-4744-b679-9930b8b3191e
 SEQUENCE:0
-DTSTAMP:20261224T033016
+DTSTAMP:20261224T040014
 DTSTART;TZID=Europe/Kyiv:20261224T080000
 DTEND;TZID=Europe/Kyiv:20261224T120000
-SUMMARY:🚫 OFF ⟲ 03:19
+SUMMARY:🚫 OFF ⟲ 03:49
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 03:30):\nШа
+ не повідомлення ДТЕК (перевірено 04:00):\nШа
  новні клієнти!\n\nМи проводимо технічні р
  оботи\, деякі сервіси тимчасово недоступ
  ні. Повідомляйте про відсутність світла 
@@ -40,37 +40,37 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 03:19
+DESCRIPTION:🚫 OFF ⟲ 03:49
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:21fce884-ca9b-4599-b81e-aee24e03b506
+UID:cf7abab1-ab32-439b-a628-3a85cccc8d04
 SEQUENCE:0
-DTSTAMP:20261224T033016
+DTSTAMP:20261224T040014
 DTSTART;TZID=Europe/Kyiv:20261224T120000
 DTEND;TZID=Europe/Kyiv:20261224T183000
-SUMMARY:⚡️ ON ⟲ 03:19
+SUMMARY:⚡️ ON ⟲ 03:49
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 03:30):\nШановні клієнти!\n\nМи проводим
+ рено 04:00):\nШановні клієнти!\n\nМи проводим
  о технічні роботи\, деякі сервіси тимчас
  ово недоступні. Повідомляйте про відсут
  ність світла в чат-боті Viber або Telegram
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 03:19
+DESCRIPTION:⚡️ ON ⟲ 03:49
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:af6ae1ff-afe2-4ef1-a8bb-895097165b98
+UID:a60e49cf-e418-4d38-b669-6dac14a4b514
 SEQUENCE:0
-DTSTAMP:20261224T033016
+DTSTAMP:20261224T040014
 DTSTART;TZID=Europe/Kyiv:20261224T183000
 DTEND;TZID=Europe/Kyiv:20261224T223000
-SUMMARY:🚫 OFF ⟲ 03:19
+SUMMARY:🚫 OFF ⟲ 03:49
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 03:30):\nШа
+ не повідомлення ДТЕК (перевірено 04:00):\nШа
  новні клієнти!\n\nМи проводимо технічні р
  оботи\, деякі сервіси тимчасово недоступ
  ні. Повідомляйте про відсутність світла 
@@ -78,26 +78,26 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 03:19
+DESCRIPTION:🚫 OFF ⟲ 03:49
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bd3ad017-d758-4944-9102-d02cc4b89d98
+UID:cc300a7b-a802-4f43-9c68-32baa4b4ae8b
 SEQUENCE:0
-DTSTAMP:20261224T033016
+DTSTAMP:20261224T040014
 DTSTART;TZID=Europe/Kyiv:20261224T223000
 DTEND;TZID=Europe/Kyiv:20261225T000000
-SUMMARY:⚡️ ON ⟲ 03:19
+SUMMARY:⚡️ ON ⟲ 03:49
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 03:30):\nШановні клієнти!\n\nМи проводим
+ рено 04:00):\nШановні клієнти!\n\nМи проводим
  о технічні роботи\, деякі сервіси тимчас
  ово недоступні. Повідомляйте про відсут
  ність світла в чат-боті Viber або Telegram
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 03:19
+DESCRIPTION:⚡️ ON ⟲ 03:49
 END:VALARM
 END:VEVENT
 END:VCALENDAR
