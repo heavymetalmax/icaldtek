@@ -6,14 +6,14 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:19f4a6a4-377b-4ba0-a5bb-0159402cbe73
+UID:85bccdeb-50b5-4d63-9b81-8aa87d6b4aa0
 SEQUENCE:0
-DTSTAMP:20261226T213015
+DTSTAMP:20261226T220015
 DTSTART;TZID=Europe/Kyiv:20261226T213000
 DTEND;TZID=Europe/Kyiv:20261227T000000
-SUMMARY:🚫 OFF ⟲ 21:18
+SUMMARY:🚫 OFF ⟲ 21:49
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 21:30):\nШа
+ не повідомлення ДТЕК (перевірено 22:00):\nШа
  новні клієнти!\n\nМи проводимо технічні р
  оботи\, деякі сервіси тимчасово недоступ
  ні. Повідомляйте про відсутність світла 
@@ -21,7 +21,7 @@ DESCRIPTION:Відключення за графіком.\n\nЗагаль
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 21:18
+DESCRIPTION:🚫 OFF ⟲ 21:49
 END:VALARM
 END:VEVENT
 END:VCALENDAR
