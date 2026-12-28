@@ -6,22 +6,164 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:d32c9083-b644-4fef-84eb-faf306227e88
+UID:f160a639-f845-48ca-9eee-dddfa6607bab
 SEQUENCE:0
-DTSTAMP:20261227T190015
-DTSTART;TZID=Europe/Kyiv:20261227T190000
-DTEND;TZID=Europe/Kyiv:20261228T000000
-SUMMARY:🚫 OFF ⟲ 18:48
-DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 19:00):\nШа
- новні клієнти!\n\nМи проводимо технічні р
- оботи\, деякі сервіси тимчасово недоступ
- ні. Повідомляйте про відсутність світла 
- в чат-боті Viber або Telegram
+DTSTAMP:20261228T020018
+DTSTART;TZID=Europe/Kyiv:20261228T013000
+DTEND;TZID=Europe/Kyiv:20261228T060000
+SUMMARY:🚨 ON ⟲ 01:48
+DESCRIPTION:Електроенергія має бути в наявнос
+ ті.\n\nПовідомлення за адресою (оновлено 01
+ :48):\nПричина: Аварійні ремонтні роботи\nЧ
+ ас початку – 19:00 27.12.2026\nОрієнтовний час в
+ ідновлення – до 03:30 28.12.2026\n\nЗагальне пов
+ ідомлення ДТЕК (перевірено 02:00):\nШановні 
+ клієнти!\n\nМи проводимо технічні роботи\,
+  деякі сервіси тимчасово недоступні. Пов
+ ідомляйте про відсутність світла в чат-б
+ оті Viber або Telegram
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 18:48
+DESCRIPTION:🚨 ON ⟲ 01:48
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:634eca85-5646-4e6f-8166-5b2cccd240ea
+SEQUENCE:0
+DTSTAMP:20261228T020018
+DTSTART;TZID=Europe/Kyiv:20261228T060000
+DTEND;TZID=Europe/Kyiv:20261228T100000
+SUMMARY:🚨 OFF ⟲ 01:48
+DESCRIPTION:Відключення за графіком.\n\nПовідо
+ млення за адресою (оновлено 01:48):\nПричина
+ : Аварійні ремонтні роботи\nЧас початку 
+ – 19:00 27.12.2026\nОрієнтовний час відновлення
+  – до 03:30 28.12.2026\n\nЗагальне повідомлення Д
+ ТЕК (перевірено 02:00):\nШановні клієнти!\n\nМ
+ и проводимо технічні роботи\, деякі серв
+ іси тимчасово недоступні. Повідомляйте 
+ про відсутність світла в чат-боті Viber або
+  Telegram
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚨 OFF ⟲ 01:48
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6312556-c49c-4153-82b5-5a4485d5b84a
+SEQUENCE:0
+DTSTAMP:20261228T020018
+DTSTART;TZID=Europe/Kyiv:20261228T100000
+DTEND;TZID=Europe/Kyiv:20261228T120000
+SUMMARY:🚨 ON ⟲ 01:48
+DESCRIPTION:Електроенергія має бути в наявнос
+ ті.\n\nПовідомлення за адресою (оновлено 01
+ :48):\nПричина: Аварійні ремонтні роботи\nЧ
+ ас початку – 19:00 27.12.2026\nОрієнтовний час в
+ ідновлення – до 03:30 28.12.2026\n\nЗагальне пов
+ ідомлення ДТЕК (перевірено 02:00):\nШановні 
+ клієнти!\n\nМи проводимо технічні роботи\,
+  деякі сервіси тимчасово недоступні. Пов
+ ідомляйте про відсутність світла в чат-б
+ оті Viber або Telegram
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚨 ON ⟲ 01:48
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01f9f3fa-cca2-48f2-9c18-74b42d7bb34a
+SEQUENCE:0
+DTSTAMP:20261228T020018
+DTSTART;TZID=Europe/Kyiv:20261228T120000
+DTEND;TZID=Europe/Kyiv:20261228T123000
+SUMMARY:🚨 OFF ⟲ 01:48
+DESCRIPTION:Відключення за графіком.\n\nПовідо
+ млення за адресою (оновлено 01:48):\nПричина
+ : Аварійні ремонтні роботи\nЧас початку 
+ – 19:00 27.12.2026\nОрієнтовний час відновлення
+  – до 03:30 28.12.2026\n\nЗагальне повідомлення Д
+ ТЕК (перевірено 02:00):\nШановні клієнти!\n\nМ
+ и проводимо технічні роботи\, деякі серв
+ іси тимчасово недоступні. Повідомляйте 
+ про відсутність світла в чат-боті Viber або
+  Telegram
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚨 OFF ⟲ 01:48
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d0c4d110-49ad-4f39-94f5-6a882a441b9b
+SEQUENCE:0
+DTSTAMP:20261228T020018
+DTSTART;TZID=Europe/Kyiv:20261228T123000
+DTEND;TZID=Europe/Kyiv:20261228T163000
+SUMMARY:🚨 ON ⟲ 01:48
+DESCRIPTION:Електроенергія має бути в наявнос
+ ті.\n\nПовідомлення за адресою (оновлено 01
+ :48):\nПричина: Аварійні ремонтні роботи\nЧ
+ ас початку – 19:00 27.12.2026\nОрієнтовний час в
+ ідновлення – до 03:30 28.12.2026\n\nЗагальне пов
+ ідомлення ДТЕК (перевірено 02:00):\nШановні 
+ клієнти!\n\nМи проводимо технічні роботи\,
+  деякі сервіси тимчасово недоступні. Пов
+ ідомляйте про відсутність світла в чат-б
+ оті Viber або Telegram
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚨 ON ⟲ 01:48
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0db33cea-f80f-47b6-a1be-67da18371ca4
+SEQUENCE:0
+DTSTAMP:20261228T020018
+DTSTART;TZID=Europe/Kyiv:20261228T163000
+DTEND;TZID=Europe/Kyiv:20261228T220000
+SUMMARY:🚨 OFF ⟲ 01:48
+DESCRIPTION:Відключення за графіком.\n\nПовідо
+ млення за адресою (оновлено 01:48):\nПричина
+ : Аварійні ремонтні роботи\nЧас початку 
+ – 19:00 27.12.2026\nОрієнтовний час відновлення
+  – до 03:30 28.12.2026\n\nЗагальне повідомлення Д
+ ТЕК (перевірено 02:00):\nШановні клієнти!\n\nМ
+ и проводимо технічні роботи\, деякі серв
+ іси тимчасово недоступні. Повідомляйте 
+ про відсутність світла в чат-боті Viber або
+  Telegram
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚨 OFF ⟲ 01:48
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4edddb91-2c88-463e-8517-0a7eca851541
+SEQUENCE:0
+DTSTAMP:20261228T020018
+DTSTART;TZID=Europe/Kyiv:20261228T220000
+DTEND;TZID=Europe/Kyiv:20261229T000000
+SUMMARY:🚨 ON ⟲ 01:48
+DESCRIPTION:Електроенергія має бути в наявнос
+ ті.\n\nПовідомлення за адресою (оновлено 01
+ :48):\nПричина: Аварійні ремонтні роботи\nЧ
+ ас початку – 19:00 27.12.2026\nОрієнтовний час в
+ ідновлення – до 03:30 28.12.2026\n\nЗагальне пов
+ ідомлення ДТЕК (перевірено 02:00):\nШановні 
+ клієнти!\n\nМи проводимо технічні роботи\,
+  деякі сервіси тимчасово недоступні. Пов
+ ідомляйте про відсутність світла в чат-б
+ оті Viber або Telegram
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:🚨 ON ⟲ 01:48
 END:VALARM
 END:VEVENT
 END:VCALENDAR
