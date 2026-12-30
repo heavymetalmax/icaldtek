@@ -43,29 +43,21 @@ jobs:
       
       - name: Install dependencies
         if: steps.check_age.outputs.should_run == 'true'
-        run: |
-          npm install
-      
-      - name: Install system dependencies
-        if: steps.check_age.outputs.should_run == 'true'
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y xvfb xauth
-          npx playwright install chromium
+        run: npm install --no-audit --no-fund
       
       - name: Generate calendars
         if: steps.check_age.outputs.should_run == 'true'
-        run: xvfb-run -a node index.js
+        run: node index.js
       
       - name: Commit and push
         if: steps.check_age.outputs.should_run == 'true'
         run: |
           git config user.name "GitHub Actions"
           git config user.email "actions@github.com"
-          git add *.ics
+          git add dtek.ics dtek-borshchahivka.ics
           if git diff --staged --quiet; then
             echo "No staged changes"
           else
             git commit -m "chore: fallback update from GitHub Actions [skip ci]"
+            git push
           fi
-          git push

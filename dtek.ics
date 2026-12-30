@@ -6,60 +6,54 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:73369a62-2a7b-4666-952f-c998782097cc
+UID:gora-20261230T0830-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261228T153014
-DTSTART;TZID=Europe/Kyiv:20261228T143000
-DTEND;TZID=Europe/Kyiv:20261228T160000
-SUMMARY:⚡️ ON ⟲ 15:18
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 15:30):\nШановні клієнти!\n\nМи проводим
- о технічні роботи\, деякі сервіси тимчас
- ово недоступні. Повідомляйте про відсут
- ність світла в чат-боті Viber або Telegram
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 15:18
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2ec79904-90e6-4e56-a768-e6b2161eae6d
-SEQUENCE:0
-DTSTAMP:20261228T153014
-DTSTART;TZID=Europe/Kyiv:20261228T160000
-DTEND;TZID=Europe/Kyiv:20261228T230000
-SUMMARY:🚫 OFF ⟲ 15:18
+DTSTAMP:20261230T144825
+DTSTART;TZID=Europe/Kyiv:20261230T083000
+DTEND;TZID=Europe/Kyiv:20261230T173000
+SUMMARY:⚠️ OFF
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 15:30):\nШа
- новні клієнти!\n\nМи проводимо технічні р
- оботи\, деякі сервіси тимчасово недоступ
- ні. Повідомляйте про відсутність світла 
- в чат-боті Viber або Telegram
+ не повідомлення ДТЕК (перевірено 16:48):\nЕк
+ стрені відключення. Плановий графік не д
+ іє.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 15:18
+DESCRIPTION:⚠️ OFF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:27961dae-f6b8-4697-b09f-90c26acbccf7
+UID:gora-20261230T1730-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20261228T153014
-DTSTART;TZID=Europe/Kyiv:20261228T230000
-DTEND;TZID=Europe/Kyiv:20261229T000000
-SUMMARY:⚡️ ON ⟲ 15:18
+DTSTAMP:20261230T144825
+DTSTART;TZID=Europe/Kyiv:20261230T173000
+DTEND;TZID=Europe/Kyiv:20261230T183000
+SUMMARY:⚠️ ON
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 15:30):\nШановні клієнти!\n\nМи проводим
- о технічні роботи\, деякі сервіси тимчас
- ово недоступні. Повідомляйте про відсут
- ність світла в чат-боті Viber або Telegram
+ рено 16:48):\nЕкстрені відключення. Планови
+ й графік не діє.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 15:18
+DESCRIPTION:⚠️ ON
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gora-20261230T1830-off@icaldtek
+SEQUENCE:0
+DTSTAMP:20261230T144825
+DTSTART;TZID=Europe/Kyiv:20261230T183000
+DTEND;TZID=Europe/Kyiv:20261231T000000
+SUMMARY:⚠️ OFF
+DESCRIPTION:Відключення за графіком.\n\nЗагаль
+ не повідомлення ДТЕК (перевірено 16:48):\nЕк
+ стрені відключення. Плановий графік не д
+ іє.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:⚠️ OFF
 END:VALARM
 END:VEVENT
 END:VCALENDAR

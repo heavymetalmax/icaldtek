@@ -1,7 +1,7 @@
 {
   "name": "dtekical",
   "version": "1.0.0",
-  "description": "",
+  "description": "DTEK KREM outage schedule to iCal generator",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -19,7 +19,6 @@
   },
   "homepage": "https://github.com/heavymetalmax/dtekical#readme",
   "dependencies": {
-    "ical-generator": "^10.0.0",
-    "playwright": "^1.58.0"
+    "ical-generator": "^10.0.0"
   }
 }

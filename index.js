@@ -1,31 +1,41 @@
-const { chromium } = require('playwright');
 const ical = require('ical-generator').default;
 const fs = require('fs');
+const https = require('https');
 const { execSync } = require('child_process');
 
-async function evaluateWithRetry(page, fn, args = undefined, options = {}) {
-  const maxRetries = options.maxRetries || 3;
-  const label = options.label || 'evaluate';
-  for (let attempt = 1; attempt <= maxRetries; attempt++) {
-    try {
-      return await page.evaluate(fn, args);
-    } catch (error) {
-      const message = error?.message || String(error);
-      console.log(`   ⚠️ ${label}: спроба ${attempt}/${maxRetries} - ${message}`);
-      if (attempt === maxRetries) throw error;
-      try {
-        await page.waitForLoadState('networkidle', { timeout: 60000 });
-      } catch (e) {
-        // ignore
+// Джерело даних: публічне дзеркало графіків ДТЕК Київська область (оновлюється ~кожні 5 хв).
+// Сам сайт dtek-krem.com.ua закритий Imperva Incapsula + hCaptcha, тому браузерний
+// скрапінг більше не працює (і не потрібен).
+const MIRROR_URL = 'https://raw.githubusercontent.com/uapowerguardkit/outage-data-ua/main/data/kyiv-region.json';
+const MIRROR_MAX_AGE_MS = 2 * 60 * 60 * 1000;
+
+function fetchJson(url, timeoutMs = 30000) {
+  return new Promise((resolve, reject) => {
+    const req = https.get(url, {
+      headers: {
+        'User-Agent': 'icaldtek/2.0 (+https://github.com/heavymetalmax/icaldtek)',
+        'Accept': 'application/json'
       }
-      try {
-        await page.reload({ waitUntil: 'networkidle', timeout: 60000 });
-      } catch (e) {
-        // ignore
+    }, (res) => {
+      if (res.statusCode !== 200) {
+        res.resume();
+        reject(new Error('HTTP ' + res.statusCode + ' від ' + url));
+        return;
       }
-      await page.waitForTimeout(1500);
-    }
-  }
+      let body = '';
+      res.setEncoding('utf8');
+      res.on('data', (chunk) => { body += chunk; });
+      res.on('end', () => {
+        try {
+          resolve(JSON.parse(body));
+        } catch (e) {
+          reject(new Error('Некоректний JSON з ' + url + ': ' + e.message));
+        }
+      });
+    });
+    req.setTimeout(timeoutMs, () => req.destroy(new Error('Таймаут запиту до ' + url)));
+    req.on('error', reject);
+  });
 }
 
 // Читаємо конфіг
@@ -36,7 +46,7 @@ try {
   console.error('❌ Помилка при читанні config.json:', error.message);
   config = {
     addresses: [{
-      id: 'default', name: 'Адреса', city: 'с. Гора', street: 'вул. Мостова', house: '21', filename: 'dtek.ics'
+      id: 'default', name: 'Адреса', city: 'с. Гора', street: 'вул. Мостова', house: '21', queue: 'GPV5.1', filename: 'dtek.ics'
     }]
   };
 }
@@ -45,151 +55,39 @@ const addresses = config.addresses || [{ id: 'default', name: 'Адреса', ..
 
 console.log('📋 Знайдено ' + addresses.length + ' адрес(и):');
 addresses.forEach((addr, i) => {
-  console.log('   ' + (i + 1) + '. ' + addr.name + ': ' + addr.city + ', ' + addr.street + ', ' + addr.house + ' → ' + addr.filename);
+  console.log('   ' + (i + 1) + '. ' + addr.name + ': ' + addr.city + ', ' + addr.street + ', ' + addr.house + ' → ' + addr.filename + (addr.queue ? ' (' + addr.queue + ')' : ' (queue НЕ ВКАЗАНО)'));
 });
 console.log('');
 
-// Отримуємо дані для адреси
-async function fetchAddressData(page, address, sessionData) {
-  const { city, street, house, queue: configQueue, forceQueue } = address;
-  
-  let apiResponse;
-  let freshSessionData = sessionData;
-  const maxRetries = 3;
-  
-  for (let attempt = 1; attempt <= maxRetries; attempt++) {
-    try {
-      // Перевіряємо чи сторінка ще активна, якщо ні - перезавантажуємо
-      try {
-        await page.evaluate(() => document.readyState);
-      } catch (e) {
-        console.log('   🔄 Сторінка втрачена, перезавантажуємо...');
-        await page.goto('https://www.dtek-krem.com.ua/ua/shutdowns', { waitUntil: 'networkidle', timeout: 60000 });
-        await page.waitForTimeout(2000);
-        // Оновлюємо sessionData після перезавантаження
-        freshSessionData = await page.evaluate(() => ({
-          fact: typeof DisconSchedule !== 'undefined' ? DisconSchedule.fact : null,
-        }));
-      }
-      
-      apiResponse = await page.evaluate(async (params) => {
-        const formData = new URLSearchParams();
-        formData.append('method', 'getHomeNum');
-        formData.append('data[0][name]', 'city');
-        formData.append('data[0][value]', params.city);
-        formData.append('data[1][name]', 'street');
-        formData.append('data[1][value]', params.street);
-        formData.append('data[2][name]', 'house_num');
-        formData.append('data[2][value]', params.house);
-        
-        const csrfMeta = document.querySelector('meta[name="csrf-token"]');
-        const csrfParam = document.querySelector('meta[name="csrf-param"]');
-        if (csrfMeta && csrfParam) {
-          formData.append(csrfParam.content, csrfMeta.content);
-        }
-        
-        const response = await fetch('/ua/ajax', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'X-Requested-With': 'XMLHttpRequest' },
-          body: formData.toString()
-        });
-        
-        return response.json();
-      }, { city, street, house });
-      
-      break; // Успішно - виходимо з циклу
-    } catch (error) {
-      console.log('   ⚠️ Спроба ' + attempt + '/' + maxRetries + ' - ' + error.message);
-      if (attempt === maxRetries) {
-        console.log('   ❌ Всі спроби вичерпано');
-        return { schedules: [], infoBlockType: null, infoBlockText: null, updateTime: null };
-      }
-      await page.waitForTimeout(2000);
-    }
+// Перетворюємо fact дзеркала у структуру, яку очікує generateCalendar().
+// Дзеркало не містить адресних даних (поточне відключення, причина, start/end),
+// тому infoBlockText/infoBlockType/currentOutage лишаються порожніми.
+function buildOutageData(fact, queue) {
+  const outageData = { schedules: [], infoBlockType: null, infoBlockText: null, updateTime: null, currentOutage: null };
+
+  const updateMatch = typeof fact.update === 'string' ? fact.update.match(/(\d{1,2}):(\d{2})/) : null;
+  if (updateMatch) {
+    outageData.updateTime = String(updateMatch[1]).padStart(2, '0') + ':' + updateMatch[2];
   }
-  
-  if (apiResponse.error) {
-    console.log('   ❌ Помилка API:', apiResponse.error);
-    return { schedules: [], infoBlockType: null, infoBlockText: null, updateTime: null, currentOutage: null };
-  }
-  
-  let outageData = { schedules: [], infoBlockType: null, infoBlockText: null, updateTime: null, currentOutage: null };
-  
-  // Час оновлення
-  if (apiResponse.updateTimestamp) {
-    const match = apiResponse.updateTimestamp.match(/(\d{1,2}):(\d{2})/);
-    if (match) {
-      outageData.updateTime = String(match[1]).padStart(2, '0') + ':' + match[2];
-    }
-  }
-  
-  // Тип відключення та повний текст інфо-вікна
-  if (apiResponse.data) {
-    const houseData = apiResponse.data[house] || Object.values(apiResponse.data)[0];
-    if (houseData?.sub_type) {
-      // Збираємо повний текст як на сайті
-      let fullText = 'Причина: ' + houseData.sub_type;
-      if (houseData.start_date) {
-        fullText += '\nЧас початку – ' + houseData.start_date;
-      }
-      if (houseData.end_date) {
-        fullText += '\nОрієнтовний час відновлення – до ' + houseData.end_date;
-      }
-      if (houseData.sub_type_info) {
-        fullText += '\n\n' + houseData.sub_type_info;
-      }
-      outageData.infoBlockText = fullText;
-      
-      // Зберігаємо поточне відключення з реальними часами
-      if (houseData.start_date && houseData.end_date) {
-        outageData.currentOutage = {
-          startDate: houseData.start_date,
-          endDate: houseData.end_date
-        };
-      }
-      
-      const subType = houseData.sub_type.toLowerCase();
-      // Спочатку перевіряємо 'аварійн', бо текст може бути "Екстренні відключення (Аварійне...)"
-      if (subType.includes('аварійн')) outageData.infoBlockType = 'accident';
-      else if (subType.includes('екстрен')) outageData.infoBlockType = 'emergency';
-      else outageData.infoBlockType = 'stabilization';
-    }
-  }
-  
-  // Графік
-  const factData = freshSessionData.fact || apiResponse.fact;
-  if (factData?.data) {
-    let queueKey = null;
-    
-    if (forceQueue && configQueue) {
-      queueKey = configQueue;
-    } else {
-      if (apiResponse.data) {
-        const houseData = apiResponse.data[house] || Object.values(apiResponse.data)[0];
-        queueKey = houseData?.sub_type_reason?.[0];
-      }
-      if (!queueKey && configQueue) queueKey = configQueue;
-    }
-    
-    if (queueKey) {
-      console.log('   ⚡ Черга: ' + queueKey);
-      Object.entries(factData.data).forEach(([dayTimestamp, dayData]) => {
-        if (dayData[queueKey]) {
-          const schedule = [];
-          Object.entries(dayData[queueKey]).forEach(([hour, status]) => {
-            let cellStatus = 'light';
-            if (status === 'no' || status === 'maybe') cellStatus = 'no-light';
-            else if (status === 'first' || status === 'mfirst') cellStatus = 'no-light-first-half';
-            else if (status === 'second' || status === 'msecond') cellStatus = 'no-light-second-half';
-            schedule.push({ hour: parseInt(hour), status: cellStatus });
-          });
-          schedule.sort((a, b) => a.hour - b.hour);
-          if (schedule.length > 0) outageData.schedules.push({ dayTimestamp: parseInt(dayTimestamp), schedule });
-        }
+
+  if (fact.data) {
+    Object.entries(fact.data).forEach(([dayTimestamp, dayData]) => {
+      if (!dayData || !dayData[queue]) return;
+      const schedule = [];
+      Object.entries(dayData[queue]).forEach(([hour, status]) => {
+        let cellStatus = 'light';
+        if (status === 'no' || status === 'maybe') cellStatus = 'no-light';
+        else if (status === 'first' || status === 'mfirst') cellStatus = 'no-light-first-half';
+        else if (status === 'second' || status === 'msecond') cellStatus = 'no-light-second-half';
+        schedule.push({ hour: parseInt(hour), status: cellStatus });
       });
-    }
+      schedule.sort((a, b) => a.hour - b.hour);
+      if (schedule.length > 0) {
+        outageData.schedules.push({ dayTimestamp: parseInt(dayTimestamp), schedule });
+      }
+    });
   }
-  
+
   return outageData;
 }
 
@@ -431,7 +329,14 @@ function generateCalendar(address, outageData, regionalEmergency, modalText, kyi
     const eventDescription = event.description + extraNotes;
 
     console.log('[DIAG]', address.filename, '{ accident:', isAccident, ', emergency:', isEmergency, ', eventSummary:', eventSummary, '}');
+    // Стабільний UID: адреса + час початку + тип події (не залежить від запуску/часового поясу хоста).
+    // Так підписані календарі оновлюють події, а не плодять дублікати.
+    const pad2 = (n) => String(n).padStart(2, '0');
+    const uidStamp = event.start.getFullYear() + pad2(event.start.getMonth() + 1) + pad2(event.start.getDate()) +
+      'T' + pad2(event.start.getHours()) + pad2(event.start.getMinutes());
+    const uid = (address.id || address.filename.replace(/\.ics$/, '')) + '-' + uidStamp + '-' + (event.isOutage ? 'off' : 'on') + '@icaldtek';
     cal.createEvent({
+      id: uid,
       start: event.start,
       end: event.end,
       summary: eventSummary,
@@ -442,29 +347,6 @@ function generateCalendar(address, outageData, regionalEmergency, modalText, kyi
   });
   
   return { cal, outageCount: allEvents.length };
-}
-
-// Читає текст спливного інфовікна з перевіркою видимості елемента.
-async function readVisibleModalText(page, maxWaitMs = 60000) {
-  const started = Date.now();
-  while (true) {
-    const text = await page.evaluate(() => {
-      const candidates = document.querySelectorAll('.modal, .popup, [role="dialog"], .alert, .notification');
-      for (const el of candidates) {
-        const cs = getComputedStyle(el);
-        const r = el.getBoundingClientRect();
-        const visible = cs.display !== 'none' && cs.visibility !== 'hidden' &&
-          parseFloat(cs.opacity || '1') > 0 && r.width > 0 && r.height > 0;
-        if (!visible) continue;
-        const t = (el.innerText || '').trim();
-        if (t.length > 10) return t;
-      }
-      return null;
-    });
-    if (text) return text;
-    if (Date.now() - started >= maxWaitMs) return null;
-    await page.waitForTimeout(5000);
-  }
 }
 
 // Стеми назв районів для визначення області дії регіонального оголошення
@@ -512,72 +394,65 @@ function isEmergencyForAddress(alertText, districtStem) {
   return false;
 }
 
-
 // Головна функція
 (async () => {
-  const isCI = process.env.CI === 'true' || process.env.GITHUB_ACTIONS === 'true';
-  const browser = await chromium.launch({ headless: isCI, slowMo: 0 });
-  const page = await browser.newPage();
-
-  console.log('🚀 Запуск...');
+  console.log('🚀 Запуск (джерело: дзеркало outage-data-ua)...');
 
   try {
-    await page.goto('https://www.dtek-krem.com.ua/ua/shutdowns', { waitUntil: 'networkidle', timeout: 60000 });
-    await page.waitForTimeout(5000);
-
-    // Читаємо спливне інфовікно: лише ВИДИМИЙ елемент із непустим текстом.
-    // Приховані DOM-шаблони повідомленнями не вважаються.
-    // Попап з'являється із затримкою, тому опитуємо до 60 с.
-    const alertText = await readVisibleModalText(page, 60000);
-
-    if (alertText) {
-      console.log('📢 Попап (повний):', alertText);
-    } else {
-      console.log('📢 Спливного вікна немає (видимість перевірено, 60 с)');
+    const mirror = await fetchJson(MIRROR_URL);
+    const lastUpdatedMs = Date.parse(mirror.lastUpdated);
+    if (!Number.isFinite(lastUpdatedMs)) {
+      throw new Error('У дзеркалі немає коректного lastUpdated');
+    }
+    const ageMinutes = Math.round((Date.now() - lastUpdatedMs) / 60000);
+    console.log('🕒 Дзеркало оновлено: ' + mirror.lastUpdated + ' (' + ageMinutes + ' хв тому)');
+    if (ageMinutes * 60000 > MIRROR_MAX_AGE_MS) {
+      throw new Error('Дзеркало застаріле: останнє оновлення ' + ageMinutes + ' хв тому');
+    }
+    if (mirror.lastUpdateStatus && mirror.lastUpdateStatus.ok === false) {
+      throw new Error('Останнє оновлення дзеркала неуспішне: ' + JSON.stringify(mirror.lastUpdateStatus));
     }
 
-    const sessionData = await evaluateWithRetry(
-      page,
-      () => ({
-        fact: typeof DisconSchedule !== 'undefined' ? DisconSchedule.fact : null,
-      }),
-      undefined,
-      { label: 'session evaluate' }
-    );
-    console.log('✅ Сесія отримана\n');
+    const attentionText = mirror.attention && mirror.attention.text ? String(mirror.attention.text).trim() : null;
+    const mirrorEmergency = !!(mirror.meta && mirror.meta.emergency);
+    if (attentionText) console.log('📢 Загальне повідомлення: ' + attentionText);
 
+    const fact = mirror.fact || {};
+    const kyivCheckTime = new Date().toLocaleTimeString('uk-UA', { timeZone: 'Europe/Kyiv', hour: '2-digit', minute: '2-digit' });
     const generatedFiles = [];
+    let missingQueue = false;
 
     for (const address of addresses) {
       console.log('📍 ' + address.name + ' (' + address.city + ', ' + address.street + ', ' + address.house + ')');
-      
-      await page.waitForTimeout(1000);
-      const outageData = await fetchAddressData(page, address, sessionData);
-      
-      console.log('   📋 Тип: ' + (outageData.infoBlockType || 'невідомо'));
-      console.log('   📅 Графіків: ' + outageData.schedules.length);
+
+      if (!address.queue) {
+        console.error('   ❌ Не вказано "queue" у config.json: дзеркало не має адресних даних, чергу треба задати явно');
+        missingQueue = true;
+        continue;
+      }
+
+      const outageData = buildOutageData(fact, address.queue);
+      console.log('   ⚡ Черга: ' + address.queue + ' | днів у графіку: ' + outageData.schedules.length);
       outageData.schedules.forEach((sched, idx) => {
         const date = new Date(sched.dayTimestamp * 1000);
         const hoursOff = sched.schedule.filter(s => s.status !== 'light').length;
-        console.log('      ' + (idx + 1) + '. ' + date.toLocaleDateString('uk-UA') + ': ' + hoursOff + ' год без світла');
-        console.log('         Слоти:', sched.schedule.map(s => `${s.hour}: ${s.status}`).join(', '));
+        console.log('      ' + (idx + 1) + '. ' + date.toLocaleDateString('uk-UA', { timeZone: 'Europe/Kyiv' }) + ': ' + hoursOff + ' год без світла');
       });
 
-      // Екстрені — зі стартового вікна, лише якщо оголошення стосується району адреси
-      const regionalEmergency = isEmergencyForAddress(alertText, address.districtStem);
-      console.log('   🛠️ Екстрені для', address.filename, ':', regionalEmergency);
-      const kyivCheckTime = new Date().toLocaleTimeString('uk-UA', { timeZone: 'Europe/Kyiv', hour: '2-digit', minute: '2-digit' });
-      const { cal, outageCount } = generateCalendar(address, outageData, regionalEmergency, alertText, kyivCheckTime);
-      
+      const regionalEmergency = mirrorEmergency || isEmergencyForAddress(attentionText, address.districtStem);
+      console.log('   🛠️ Екстрені для ' + address.filename + ':', regionalEmergency);
+
+      const { cal, outageCount } = generateCalendar(address, outageData, regionalEmergency, attentionText, kyivCheckTime);
+
       // Не записуємо порожній календар
       if (outageCount === 0) {
         console.log('   ⚠️ Порожній календар - пропускаємо запис ' + address.filename + '\n');
         continue;
       }
-      
+
       fs.writeFileSync(address.filename, cal.toString());
       generatedFiles.push(address.filename);
-      console.log('   ✅ ' + address.filename + ' (' + outageCount + ' відкл.)\n');
+      console.log('   ✅ ' + address.filename + ' (' + outageCount + ' подій)\n');
     }
 
     // Автоматичний коміт/пуш згенерованих файлів (запускається тільки коли
@@ -585,59 +460,50 @@ function isEmergencyForAddress(alertText, districtStem) {
     // Коміт містить [skip ci], щоб уникнути циклів повторного тригеру workflow.
     const shouldAutoPush = process.env.GITHUB_ACTIONS === 'true' || process.env.CI === 'true' || process.env.AUTO_PUSH === 'true';
     if (shouldAutoPush) {
-      try {
-        if (generatedFiles.length === 0) {
-          console.log('🧾 Немає згенерованих файлів для запису в git.');
-        } else {
-          console.log('🗂️  Підготовка до git commit/push для файлів:', generatedFiles.join(', '));
-          try {
-            execSync('git add ' + generatedFiles.join(' '), { stdio: 'inherit' });
-          } catch (e) {
-            console.log('   ⚠️ Помилка при git add (ігноруємо):', e.message);
-          }
-
-          let hasChanges = false;
-          try {
-            execSync('git diff --staged --quiet');
-            hasChanges = false;
-          } catch (e) {
-            hasChanges = true;
-          }
-
-          if (hasChanges) {
-            try {
-              execSync('git config user.name "github-actions[bot]"');
-              execSync('git config user.email "github-actions[bot]@users.noreply.github.com"');
-              execSync('git commit -m "chore(ci): update generated calendars [skip ci]"', { stdio: 'inherit' });
-
-              if (process.env.GITHUB_TOKEN && process.env.GITHUB_REPOSITORY) {
-                const remoteUrl = `https://x-access-token:${process.env.GITHUB_TOKEN}@github.com/${process.env.GITHUB_REPOSITORY}.git`;
-                execSync(`git remote set-url origin "${remoteUrl}"`);
-                execSync('git push origin HEAD:main', { stdio: 'inherit' });
-              } else {
-                execSync('git push', { stdio: 'inherit' });
-              }
-              console.log('✅ Зміни в календарях закомічені та запушені.');
-            } catch (e) {
-              console.error('❌ Помилка при commit/push:', e.message);
-              throw e;
-            }
-          } else {
-            console.log('🧘 Немає змін для коміту.');
-          }
+      if (generatedFiles.length === 0) {
+        console.log('🧾 Немає згенерованих файлів для запису в git.');
+      } else {
+        console.log('🗂️  Підготовка до git commit/push для файлів:', generatedFiles.join(', '));
+        try {
+          execSync('git add ' + generatedFiles.join(' '), { stdio: 'inherit' });
+        } catch (e) {
+          console.log('   ⚠️ Помилка при git add (ігноруємо):', e.message);
         }
-      } catch (e) {
-        console.error('❌ Непередбачена помилка при автопуші:', e.message);
-        throw e;
+
+        let hasChanges = false;
+        try {
+          execSync('git diff --staged --quiet');
+        } catch (e) {
+          hasChanges = true;
+        }
+
+        if (hasChanges) {
+          execSync('git config user.name "github-actions[bot]"');
+          execSync('git config user.email "github-actions[bot]@users.noreply.github.com"');
+          execSync('git commit -m "chore(ci): update generated calendars [skip ci]"', { stdio: 'inherit' });
+
+          if (process.env.GITHUB_TOKEN && process.env.GITHUB_REPOSITORY) {
+            const remoteUrl = `https://x-access-token:${process.env.GITHUB_TOKEN}@github.com/${process.env.GITHUB_REPOSITORY}.git`;
+            execSync(`git remote set-url origin "${remoteUrl}"`);
+            execSync('git push origin HEAD:main', { stdio: 'inherit' });
+          } else {
+            execSync('git push', { stdio: 'inherit' });
+          }
+          console.log('✅ Зміни в календарях закомічені та запушені.');
+        } else {
+          console.log('🧘 Немає змін для коміту.');
+        }
       }
     } else {
       console.log('🧘 Автопуш вимкнено (щоб увімкнути, встановіть AUTO_PUSH=true або запускайте в CI).');
     }
 
-    await browser.close();
+    if (missingQueue) {
+      console.error('❌ Є адреси без "queue" у config.json — вони пропущені.');
+      process.exitCode = 1;
+    }
   } catch (error) {
     console.error('❌ Помилка:', error.message);
     process.exitCode = 1;
-    await browser.close();
   }
 })();

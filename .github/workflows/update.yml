@@ -25,24 +25,11 @@ jobs:
       - name: 📦 Встановити Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '20'
           cache: 'npm'
-      
-      - name: 💾 Кешувати Playwright браузери
-        uses: actions/cache@v4
-        id: playwright-cache
-        with:
-          path: ~/.cache/ms-playwright
-          key: ${{ runner.os }}-playwright-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-playwright-
       
       - name: 🔧 Встановити залежності
         run: npm ci
-      
-      - name: 🎭 Встановити Playwright браузери
-        if: steps.playwright-cache.outputs.cache-hit != 'true'
-        run: npx playwright install chromium chromium-headless-shell --with-deps
       
       - name: 🎬 Запустити скрипт
         run: node index.js
