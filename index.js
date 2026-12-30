@@ -485,9 +485,15 @@ function isEmergencyForAddress(alertText, districtStem) {
           if (process.env.GITHUB_TOKEN && process.env.GITHUB_REPOSITORY) {
             const remoteUrl = `https://x-access-token:${process.env.GITHUB_TOKEN}@github.com/${process.env.GITHUB_REPOSITORY}.git`;
             execSync(`git remote set-url origin "${remoteUrl}"`);
+          }
+          // Пуш може відхилитись, якщо паралельно встиг написати хтось інший
+          // (напр., ручний запуск під час планового) — перебазуємось і пробуємо ще раз.
+          try {
             execSync('git push origin HEAD:main', { stdio: 'inherit' });
-          } else {
-            execSync('git push', { stdio: 'inherit' });
+          } catch (pushErr) {
+            console.log('   ⚠️ Push відхилено, робимо git pull --rebase і повторюємо:', pushErr.message);
+            execSync('git pull --rebase origin main', { stdio: 'inherit' });
+            execSync('git push origin HEAD:main', { stdio: 'inherit' });
           }
           console.log('✅ Зміни в календарях закомічені та запушені.');
         } else {
