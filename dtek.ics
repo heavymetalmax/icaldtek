@@ -8,12 +8,12 @@ X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
 UID:gora-20261230T0830-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261230T145546
+DTSTAMP:20261230T145813
 DTSTART;TZID=Europe/Kyiv:20261230T083000
 DTEND;TZID=Europe/Kyiv:20261230T173000
 SUMMARY:⚠️ OFF
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 16:55):\nЕк
+ не повідомлення ДТЕК (перевірено 16:58):\nЕк
  стрені відключення. Плановий графік не д
  іє.
 BEGIN:VALARM
@@ -25,13 +25,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gora-20261230T1730-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20261230T145546
+DTSTAMP:20261230T145813
 DTSTART;TZID=Europe/Kyiv:20261230T173000
 DTEND;TZID=Europe/Kyiv:20261230T183000
 SUMMARY:⚠️ ON
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 16:55):\nЕкстрені відключення. Планови
+ рено 16:58):\nЕкстрені відключення. Планови
  й графік не діє.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -42,12 +42,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gora-20261230T1830-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261230T145546
+DTSTAMP:20261230T145813
 DTSTART;TZID=Europe/Kyiv:20261230T183000
 DTEND;TZID=Europe/Kyiv:20261231T000000
 SUMMARY:⚠️ OFF
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 16:55):\nЕк
+ не повідомлення ДТЕК (перевірено 16:58):\nЕк
  стрені відключення. Плановий графік не д
  іє.
 BEGIN:VALARM
