@@ -8,50 +8,50 @@ X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
 UID:borshchahivka-20261231T0630-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T092019
+DTSTAMP:20261231T133005
 DTSTART;TZID=Europe/Kyiv:20261231T063000
-DTEND;TZID=Europe/Kyiv:20261231T143000
-SUMMARY:🚫 OFF ⟲ 03:01
+DTEND;TZID=Europe/Kyiv:20261231T140000
+SUMMARY:🚫 OFF ⟲ 13:01
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 11:20):\nВі
+ не повідомлення ДТЕК (перевірено 13:30):\nВі
  дновлено планові графіки. Резервні дані.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 03:01
+DESCRIPTION:🚫 OFF ⟲ 13:01
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:borshchahivka-20261231T1430-on@icaldtek
+UID:borshchahivka-20261231T1400-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T092019
-DTSTART;TZID=Europe/Kyiv:20261231T143000
-DTEND;TZID=Europe/Kyiv:20261231T160000
-SUMMARY:⚡️ ON ⟲ 03:01
+DTSTAMP:20261231T133005
+DTSTART;TZID=Europe/Kyiv:20261231T140000
+DTEND;TZID=Europe/Kyiv:20261231T173000
+SUMMARY:⚡️ ON ⟲ 13:01
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 11:20):\nВідновлено планові графіки. Ре
+ рено 13:30):\nВідновлено планові графіки. Ре
  зервні дані.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 03:01
+DESCRIPTION:⚡️ ON ⟲ 13:01
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:borshchahivka-20261231T1600-off@icaldtek
+UID:borshchahivka-20261231T1730-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T092019
-DTSTART;TZID=Europe/Kyiv:20261231T160000
+DTSTAMP:20261231T133005
+DTSTART;TZID=Europe/Kyiv:20261231T173000
 DTEND;TZID=Europe/Kyiv:20270101T000000
-SUMMARY:🚫 OFF ⟲ 03:01
+SUMMARY:🚫 OFF ⟲ 13:01
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 11:20):\nВі
+ не повідомлення ДТЕК (перевірено 13:30):\nВі
  дновлено планові графіки. Резервні дані.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 03:01
+DESCRIPTION:🚫 OFF ⟲ 13:01
 END:VALARM
 END:VEVENT
 END:VCALENDAR
