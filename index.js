@@ -7,7 +7,6 @@ const { execSync } = require('child_process');
 // Сам сайт dtek-krem.com.ua закритий Imperva Incapsula + hCaptcha, тому браузерний
 // скрапінг більше не працює (і не потрібен).
 const MIRROR_URL = 'https://raw.githubusercontent.com/uapowerguardkit/outage-data-ua/main/data/kyiv-region.json';
-const MIRROR_MAX_AGE_MS = 2 * 60 * 60 * 1000;
 
 function fetchJson(url, timeoutMs = 30000) {
   return new Promise((resolve, reject) => {
@@ -401,14 +400,14 @@ function isEmergencyForAddress(alertText, districtStem) {
   try {
     const mirror = await fetchJson(MIRROR_URL);
     const lastUpdatedMs = Date.parse(mirror.lastUpdated);
+    // Увага: lastUpdated у дзеркалі змінюється лише коли змінився вміст графіка,
+    // а не на кожному опитуванні. Тому старіння lastUpdated НЕ є помилкою:
+    // графік може бути незмінним годинами. Валідність визначає lastUpdateStatus.
     if (!Number.isFinite(lastUpdatedMs)) {
       throw new Error('У дзеркалі немає коректного lastUpdated');
     }
     const ageMinutes = Math.round((Date.now() - lastUpdatedMs) / 60000);
     console.log('🕒 Дзеркало оновлено: ' + mirror.lastUpdated + ' (' + ageMinutes + ' хв тому)');
-    if (ageMinutes * 60000 > MIRROR_MAX_AGE_MS) {
-      throw new Error('Дзеркало застаріле: останнє оновлення ' + ageMinutes + ' хв тому');
-    }
     if (mirror.lastUpdateStatus && mirror.lastUpdateStatus.ok === false) {
       throw new Error('Останнє оновлення дзеркала неуспішне: ' + JSON.stringify(mirror.lastUpdateStatus));
     }
@@ -432,6 +431,13 @@ function isEmergencyForAddress(alertText, districtStem) {
       }
 
       const outageData = buildOutageData(fact, address.queue);
+      // У заголовку подій показуємо час оновлення даних (⟲ HH:MM). У дзеркалі
+      // fact.update порожній, тож беремо час останньої зміни даних із lastUpdated.
+      if (!outageData.updateTime && Number.isFinite(lastUpdatedMs)) {
+        outageData.updateTime = new Date(lastUpdatedMs).toLocaleTimeString('uk-UA', {
+          timeZone: 'Europe/Kyiv', hour: '2-digit', minute: '2-digit'
+        });
+      }
       console.log('   ⚡ Черга: ' + address.queue + ' | днів у графіку: ' + outageData.schedules.length);
       outageData.schedules.forEach((sched, idx) => {
         const date = new Date(sched.dayTimestamp * 1000);
