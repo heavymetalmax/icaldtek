@@ -6,85 +6,52 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:borshchahivka-20261231T0000-off@icaldtek
-SEQUENCE:0
-DTSTAMP:20261231T014738
-DTSTART;TZID=Europe/Kyiv:20261231T000000
-DTEND;TZID=Europe/Kyiv:20261231T040000
-SUMMARY:🚫 OFF
-DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 03:47):\nВі
- дновлено планові графіки. Резервні дані.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:borshchahivka-20261231T0400-on@icaldtek
-SEQUENCE:0
-DTSTAMP:20261231T014738
-DTSTART;TZID=Europe/Kyiv:20261231T040000
-DTEND;TZID=Europe/Kyiv:20261231T063000
-SUMMARY:⚡️ ON
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 03:47):\nВідновлено планові графіки. Ре
- зервні дані.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:borshchahivka-20261231T0630-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T014738
+DTSTAMP:20261231T092019
 DTSTART;TZID=Europe/Kyiv:20261231T063000
 DTEND;TZID=Europe/Kyiv:20261231T143000
-SUMMARY:🚫 OFF
+SUMMARY:🚫 OFF ⟲ 03:01
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 03:47):\nВі
+ не повідомлення ДТЕК (перевірено 11:20):\nВі
  дновлено планові графіки. Резервні дані.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF
+DESCRIPTION:🚫 OFF ⟲ 03:01
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:borshchahivka-20261231T1430-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T014738
+DTSTAMP:20261231T092019
 DTSTART;TZID=Europe/Kyiv:20261231T143000
 DTEND;TZID=Europe/Kyiv:20261231T160000
-SUMMARY:⚡️ ON
+SUMMARY:⚡️ ON ⟲ 03:01
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 03:47):\nВідновлено планові графіки. Ре
+ рено 11:20):\nВідновлено планові графіки. Ре
  зервні дані.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON
+DESCRIPTION:⚡️ ON ⟲ 03:01
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:borshchahivka-20261231T1600-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T014738
+DTSTAMP:20261231T092019
 DTSTART;TZID=Europe/Kyiv:20261231T160000
 DTEND;TZID=Europe/Kyiv:20270101T000000
-SUMMARY:🚫 OFF
+SUMMARY:🚫 OFF ⟲ 03:01
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 03:47):\nВі
+ не повідомлення ДТЕК (перевірено 11:20):\nВі
  дновлено планові графіки. Резервні дані.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF
+DESCRIPTION:🚫 OFF ⟲ 03:01
 END:VALARM
 END:VEVENT
 END:VCALENDAR
