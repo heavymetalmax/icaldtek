@@ -8,84 +8,84 @@ X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
 UID:gora-20270101T0000-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T222157
+DTSTAMP:20270101T003004
 DTSTART;TZID=Europe/Kyiv:20270101T000000
 DTEND;TZID=Europe/Kyiv:20270101T033000
-SUMMARY:⚡️ ON ⟲ 00:01
+SUMMARY:⚡️ ON ⟲ 00:26
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 00:21):\nВідновлено планові графіки. Ре
- зервні дані.
+ рено 00:30):\nПлановий графік із резервного 
+ джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 00:01
+DESCRIPTION:⚡️ ON ⟲ 00:26
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gora-20270101T0330-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T222157
+DTSTAMP:20270101T003004
 DTSTART;TZID=Europe/Kyiv:20270101T033000
 DTEND;TZID=Europe/Kyiv:20270101T080000
-SUMMARY:🚫 OFF ⟲ 00:01
+SUMMARY:🚫 OFF ⟲ 00:26
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 00:21):\nВі
- дновлено планові графіки. Резервні дані.
+ не повідомлення ДТЕК (перевірено 00:30):\nПл
+ ановий графік із резервного джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 00:01
+DESCRIPTION:🚫 OFF ⟲ 00:26
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gora-20270101T0800-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T222157
+DTSTAMP:20270101T003004
 DTSTART;TZID=Europe/Kyiv:20270101T080000
 DTEND;TZID=Europe/Kyiv:20270101T140000
-SUMMARY:⚡️ ON ⟲ 00:01
+SUMMARY:⚡️ ON ⟲ 00:26
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 00:21):\nВідновлено планові графіки. Ре
- зервні дані.
+ рено 00:30):\nПлановий графік із резервного 
+ джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 00:01
+DESCRIPTION:⚡️ ON ⟲ 00:26
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gora-20270101T1400-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T222157
+DTSTAMP:20270101T003004
 DTSTART;TZID=Europe/Kyiv:20270101T140000
 DTEND;TZID=Europe/Kyiv:20270101T213000
-SUMMARY:🚫 OFF ⟲ 00:01
+SUMMARY:🚫 OFF ⟲ 00:26
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 00:21):\nВі
- дновлено планові графіки. Резервні дані.
+ не повідомлення ДТЕК (перевірено 00:30):\nПл
+ ановий графік із резервного джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 00:01
+DESCRIPTION:🚫 OFF ⟲ 00:26
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gora-20270101T2130-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T222157
+DTSTAMP:20270101T003004
 DTSTART;TZID=Europe/Kyiv:20270101T213000
 DTEND;TZID=Europe/Kyiv:20270102T000000
-SUMMARY:⚡️ ON ⟲ 00:01
+SUMMARY:⚡️ ON ⟲ 00:26
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 00:21):\nВідновлено планові графіки. Ре
- зервні дані.
+ рено 00:30):\nПлановий графік із резервного 
+ джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 00:01
+DESCRIPTION:⚡️ ON ⟲ 00:26
 END:VALARM
 END:VEVENT
 END:VCALENDAR
