@@ -6,36 +6,19 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:borshchahivka-20261231T1400-on@icaldtek
+UID:borshchahivka-20261231T1530-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20261231T153004
-DTSTART;TZID=Europe/Kyiv:20261231T140000
-DTEND;TZID=Europe/Kyiv:20261231T173000
-SUMMARY:⚡️ ON ⟲ 14:11
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 15:30):\nВідновлено планові графіки. Ре
- зервні дані.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 14:11
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:borshchahivka-20261231T1730-off@icaldtek
-SEQUENCE:0
-DTSTAMP:20261231T153004
-DTSTART;TZID=Europe/Kyiv:20261231T173000
+DTSTAMP:20261231T165026
+DTSTART;TZID=Europe/Kyiv:20261231T153000
 DTEND;TZID=Europe/Kyiv:20270101T000000
-SUMMARY:🚫 OFF ⟲ 14:11
+SUMMARY:🚫 OFF ⟲ 18:01
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 15:30):\nВі
+ не повідомлення ДТЕК (перевірено 18:50):\nВі
  дновлено планові графіки. Резервні дані.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 14:11
+DESCRIPTION:🚫 OFF ⟲ 18:01
 END:VALARM
 END:VEVENT
 END:VCALENDAR
