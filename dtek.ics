@@ -6,102 +6,85 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:gora-20270101T2130-on@icaldtek
-SEQUENCE:0
-DTSTAMP:20270102T000006
-DTSTART;TZID=Europe/Kyiv:20270101T213000
-DTEND;TZID=Europe/Kyiv:20270102T003000
-SUMMARY:⚡️ ON ⟲ 23:41
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 00:00):\nПлановий графік із резервного 
- джерела.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 23:41
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:gora-20270102T0030-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20270102T000006
+DTSTAMP:20270102T003004
 DTSTART;TZID=Europe/Kyiv:20270102T003000
 DTEND;TZID=Europe/Kyiv:20270102T023000
-SUMMARY:🚫 OFF ⟲ 23:41
+SUMMARY:🚫 OFF ⟲ 00:01
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 00:00):\nПл
+ не повідомлення ДТЕК (перевірено 00:30):\nПл
  ановий графік із резервного джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 23:41
+DESCRIPTION:🚫 OFF ⟲ 00:01
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gora-20270102T0230-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20270102T000006
+DTSTAMP:20270102T003004
 DTSTART;TZID=Europe/Kyiv:20270102T023000
 DTEND;TZID=Europe/Kyiv:20270102T110000
-SUMMARY:⚡️ ON ⟲ 23:41
+SUMMARY:⚡️ ON ⟲ 00:01
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 00:00):\nПлановий графік із резервного 
+ рено 00:30):\nПлановий графік із резервного 
  джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 23:41
+DESCRIPTION:⚡️ ON ⟲ 00:01
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gora-20270102T1100-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20270102T000006
+DTSTAMP:20270102T003004
 DTSTART;TZID=Europe/Kyiv:20270102T110000
 DTEND;TZID=Europe/Kyiv:20270102T160000
-SUMMARY:🚫 OFF ⟲ 23:41
+SUMMARY:🚫 OFF ⟲ 00:01
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 00:00):\nПл
+ не повідомлення ДТЕК (перевірено 00:30):\nПл
  ановий графік із резервного джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 23:41
+DESCRIPTION:🚫 OFF ⟲ 00:01
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gora-20270102T1600-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20270102T000006
+DTSTAMP:20270102T003004
 DTSTART;TZID=Europe/Kyiv:20270102T160000
 DTEND;TZID=Europe/Kyiv:20270102T213000
-SUMMARY:⚡️ ON ⟲ 23:41
+SUMMARY:⚡️ ON ⟲ 00:01
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 00:00):\nПлановий графік із резервного 
+ рено 00:30):\nПлановий графік із резервного 
  джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 23:41
+DESCRIPTION:⚡️ ON ⟲ 00:01
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gora-20270102T2130-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20270102T000006
+DTSTAMP:20270102T003004
 DTSTART;TZID=Europe/Kyiv:20270102T213000
 DTEND;TZID=Europe/Kyiv:20270103T000000
-SUMMARY:🚫 OFF ⟲ 23:41
+SUMMARY:🚫 OFF ⟲ 00:01
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 00:00):\nПл
+ не повідомлення ДТЕК (перевірено 00:30):\nПл
  ановий графік із резервного джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 23:41
+DESCRIPTION:🚫 OFF ⟲ 00:01
 END:VALARM
 END:VEVENT
 END:VCALENDAR
