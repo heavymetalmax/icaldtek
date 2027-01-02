@@ -6,31 +6,15 @@ X-WR-CALNAME:⚡️Борщагівка
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:borshchahivka-20270102T0030-off@icaldtek
-SEQUENCE:0
-DTSTAMP:20270101T235535
-DTSTART;TZID=Europe/Kyiv:20270102T003000
-DTEND;TZID=Europe/Kyiv:20270102T040000
-SUMMARY:🚫 OFF ⟲ 01:10
-DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 01:55):\nПл
- ановий графік із резервного джерела.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 01:10
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:borshchahivka-20270102T0400-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20270101T235535
+DTSTAMP:20270102T040006
 DTSTART;TZID=Europe/Kyiv:20270102T040000
 DTEND;TZID=Europe/Kyiv:20270102T110000
 SUMMARY:⚡️ ON ⟲ 01:10
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 01:55):\nПлановий графік із резервного 
+ рено 04:00):\nПлановий графік із резервного 
  джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -41,12 +25,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:borshchahivka-20270102T1100-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20270101T235535
+DTSTAMP:20270102T040006
 DTSTART;TZID=Europe/Kyiv:20270102T110000
 DTEND;TZID=Europe/Kyiv:20270102T160000
 SUMMARY:🚫 OFF ⟲ 01:10
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 01:55):\nПл
+ не повідомлення ДТЕК (перевірено 04:00):\nПл
  ановий графік із резервного джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -57,13 +41,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:borshchahivka-20270102T1600-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20270101T235535
+DTSTAMP:20270102T040006
 DTSTART;TZID=Europe/Kyiv:20270102T160000
 DTEND;TZID=Europe/Kyiv:20270102T213000
 SUMMARY:⚡️ ON ⟲ 01:10
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 01:55):\nПлановий графік із резервного 
+ рено 04:00):\nПлановий графік із резервного 
  джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -74,12 +58,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:borshchahivka-20270102T2130-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20270101T235535
+DTSTAMP:20270102T040006
 DTSTART;TZID=Europe/Kyiv:20270102T213000
 DTEND;TZID=Europe/Kyiv:20270103T000000
 SUMMARY:🚫 OFF ⟲ 01:10
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 01:55):\nПл
+ не повідомлення ДТЕК (перевірено 04:00):\nПл
  ановий графік із резервного джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
