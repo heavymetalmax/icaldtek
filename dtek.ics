@@ -6,69 +6,52 @@ X-WR-CALNAME:⚡️Гора
 TIMEZONE-ID:Europe/Kyiv
 X-WR-TIMEZONE:Europe/Kyiv
 BEGIN:VEVENT
-UID:gora-20270102T0330-on@icaldtek
-SEQUENCE:0
-DTSTAMP:20270102T110005
-DTSTART;TZID=Europe/Kyiv:20270102T033000
-DTEND;TZID=Europe/Kyiv:20270102T113000
-SUMMARY:⚡️ ON ⟲ 10:46
-DESCRIPTION:Електроенергія має бути в наявнос
- ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 11:00):\nПлановий графік із резервного 
- джерела.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 10:46
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:gora-20270102T1130-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20270102T110005
+DTSTAMP:20270102T113005
 DTSTART;TZID=Europe/Kyiv:20270102T113000
-DTEND;TZID=Europe/Kyiv:20270102T183000
-SUMMARY:🚫 OFF ⟲ 10:46
+DTEND;TZID=Europe/Kyiv:20270102T190000
+SUMMARY:🚫 OFF ⟲ 11:21
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 11:00):\nПл
+ не повідомлення ДТЕК (перевірено 11:30):\nПл
  ановий графік із резервного джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 10:46
+DESCRIPTION:🚫 OFF ⟲ 11:21
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gora-20270102T1830-on@icaldtek
+UID:gora-20270102T1900-on@icaldtek
 SEQUENCE:0
-DTSTAMP:20270102T110005
-DTSTART;TZID=Europe/Kyiv:20270102T183000
+DTSTAMP:20270102T113005
+DTSTART;TZID=Europe/Kyiv:20270102T190000
 DTEND;TZID=Europe/Kyiv:20270102T213000
-SUMMARY:⚡️ ON ⟲ 10:46
+SUMMARY:⚡️ ON ⟲ 11:21
 DESCRIPTION:Електроенергія має бути в наявнос
  ті.\n\nЗагальне повідомлення ДТЕК (переві
- рено 11:00):\nПлановий графік із резервного 
+ рено 11:30):\nПлановий графік із резервного 
  джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:⚡️ ON ⟲ 10:46
+DESCRIPTION:⚡️ ON ⟲ 11:21
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gora-20270102T2130-off@icaldtek
 SEQUENCE:0
-DTSTAMP:20270102T110005
+DTSTAMP:20270102T113005
 DTSTART;TZID=Europe/Kyiv:20270102T213000
 DTEND;TZID=Europe/Kyiv:20270103T000000
-SUMMARY:🚫 OFF ⟲ 10:46
+SUMMARY:🚫 OFF ⟲ 11:21
 DESCRIPTION:Відключення за графіком.\n\nЗагаль
- не повідомлення ДТЕК (перевірено 11:00):\nПл
+ не повідомлення ДТЕК (перевірено 11:30):\nПл
  ановий графік із резервного джерела.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
-DESCRIPTION:🚫 OFF ⟲ 10:46
+DESCRIPTION:🚫 OFF ⟲ 11:21
 END:VALARM
 END:VEVENT
 END:VCALENDAR
